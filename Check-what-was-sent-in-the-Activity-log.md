@@ -5,7 +5,7 @@ Use this page when you want to know whether a booking's email, calendar entry, m
 > **Quick version.** Open **Integrations** (step 1). Click **Activity log** (step 2). Narrow the list with **Provider** (step 3) and **Status** (step 4). Read a row's status and its reason (step 5). Click **Refresh** to see new rows (step 6). You change nothing.
 
 > **In plain words.**
-> - The *Integration log* is a list. It holds one row for each step Benchpress Scheduler took, or chose not to take, after a booking.
+> - The *Activity log* is a list. It holds one row for each step Benchpress Scheduler took, or chose not to take, after a booking.
 > - A *provider* is the kind of step: **Google**, **Zoho**, **Webhooks** or **Email**.
 > - The **orange circles with numbers** on the pictures are *markers*. Each number matches a number in the text.
 > - The orange **Demo data** label and the names in the pictures (such as Demo Co Consulting) are practice data on most pictures. They are invented. In your own workspace, you see your own name.
@@ -18,7 +18,7 @@ Use this page when you want to know whether a booking's email, calendar entry, m
 ## Steps
 
 1. Open **Integrations** in the menu at the side of the screen. It is the eighth icon from the top, a plug. The **Health** panel is at the top of the screen. See [Check that everything works](Check-that-everything-works).
-2. Click **Activity log** (marker 1 in Figure 1) at the top right. The **Integration log** opens.
+2. Click **Activity log** (marker 1 in Figure 1) at the top right. The **Activity log** screen opens.
 
 ![Integrations screen. 1 Activity log button at the top right.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/check-the-integration-log-01-open-log.png)
 
@@ -33,9 +33,9 @@ Use this page when you want to know whether a booking's email, calendar entry, m
 5. Find a row with the status **Skipped** (marker 3). Read the **Reason** at the right of the row. In the picture it says "Zoho not connected": Benchpress did not send the booking to Zoho because Zoho is not linked to this workspace yet. A **Skipped** row is not a fault. It means the step was not needed or not possible. The table after Figure 2 says what each status means.
 6. Click **Refresh** (marker 4) to load the newest rows.
 
-![Integration log. 1 Provider filter, 2 Status filter, 3 a Skipped row with its reason, 4 Refresh.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/check-the-integration-log-02-log.png)
+![Activity log. 1 Provider filter, 2 Status filter, 3 a Skipped row with its reason, 4 Refresh.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/check-the-integration-log-02-log.png)
 
-*Figure 2. The Integration log with its filters and a Skipped row. The emails in the picture say **Sending**, because the practice workspace keeps its emails and sends none.*
+*Figure 2. The Activity log with its filters and a Skipped row. The emails in the picture say **Sending**, because the practice workspace keeps its emails and sends none.*
 
 | Marker | What it is |
 |---|---|
@@ -87,4 +87,4 @@ If it still does not work, ask your Benchpress contact.
 
 *The people, names and links in the pictures are invented. They are not real.*
 
-*Checked against Benchpress Scheduler on 2026-12-07.*
+*Checked against Benchpress Scheduler on 2026-12-08.*

@@ -33,17 +33,17 @@ Most of what the checks look at is set up by Benchpress: the email account, the 
 |---|---|
 | 1 | The badge: **All good**, or the number of problems |
 | 2 | The five checks. A green tick means fine |
-| 3 | **Activity log**: the list of every email and calendar step. See [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log) |
+| 3 | **Activity log**: the list of every email and calendar step. See [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log) |
 
 On the practice workspace in the pictures, the first check says "Email: demo mode, emails are captured". The practice workspace keeps its emails and sends none. On your own workspace this check says **Email is set up**.
 
 | Check | When it is fine | When it shows a problem | What you do |
 |---|---|---|---|
 | Email | **Email is set up** | **Email is not set up**. No confirmation or reminder can be sent | Write to your Benchpress contact. The waiting emails go out once email works |
-| Background jobs | **Background jobs are running** | **Background jobs are off**. Reminders are not sent, unanswered requests do not expire and meetings are not marked done | Write to your Benchpress contact |
+| Background jobs | **Background jobs are running** | **Background jobs are off**, or **Background jobs are paused**. Reminders are not sent, unanswered requests do not expire and meetings are not marked done | Write to your Benchpress contact. A short pause can happen while Benchpress updates the app. If the line still says paused after an hour, write to them |
 | Booking emails | **Booking emails are delivered** | A number of booking emails were not delivered in the last 7 days, or have waited more than an hour | Click **Open Activity log** on that line to see why. Then write to your Benchpress contact |
 | Calendar connections | **Calendar connections work** | A number of hosts must connect their calendar again. Their names follow | Ask each named host to sign in to their calendar again (see "Warnings on the Dashboard") |
-| Links in emails | **Links in emails use** and your booking address | The line says that the links use another address because a setting is missing. A line of technical text follows. The links in your emails may not open for your customers | Write to your Benchpress contact and copy the line into your message. Benchpress sets the address. You do not type the technical text anywhere |
+| Links in emails | **Links in emails use** and your booking address | **Links in emails point to** another address, and the grey sentence says "Ask your Benchpress contact to set the site's web address." The links in your emails may not open for your customers | Write to your Benchpress contact and copy the line into your message. Benchpress sets the address. You do not change anything yourself |
 
 4. If a check shows a warning sign, read the grey sentence under it (marker 2 in Figure 2). It says what stops working and who can fix it. The picture shows background jobs that are off. When the sentence asks you to contact the people who run the system, that means Benchpress.
 5. Write to your Benchpress contact. Copy the words of the warning into your message. See [Get help from Benchpress](Get-help-from-Benchpress).
@@ -83,7 +83,7 @@ The same problems also show as coloured boxes at the top of the **Dashboard**, u
 | **Connect your Google account again** (or Zoho) | The host whose calendar stopped working | Click **Open Integrations** in the box. On your own Google or Zoho card, click **Sign in again** and sign in. The host also gets an email with the same title |
 | A number of **booking emails were not delivered** | A host sees their own bookings. The admin sees all | A host asks the workspace admin. The admin clicks **Open Activity log** and writes to the Benchpress contact |
 | A number of **hosts must connect their calendar again**, with their names | The workspace admin | Ask each named host to sign in again, as in the second row |
-| **Background jobs are off** | The workspace admin | Write to your Benchpress contact |
+| **Background jobs are off**, or **Background jobs are paused** | The workspace admin | Write to your Benchpress contact |
 
 While a host's calendar is not connected, people can book times when that host is busy, and new bookings are not added to the calendar. The booking links keep working. After the host signs in again, the bookings made in the meantime are added to the calendar.
 
@@ -102,11 +102,11 @@ If it still does not work, write to your Benchpress contact.
 
 ## What to do next
 
-- [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log)
+- [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log)
 - [An email did not arrive](An-email-did-not-arrive)
 - [See what is connected](See-what-is-connected)
 - [All pages of this guide](Home)
 
 *The people, names and links in the pictures are invented. They are not real.*
 
-*Checked against Benchpress Scheduler on 2026-12-07.*
+*Checked against Benchpress Scheduler on 2026-12-08.*

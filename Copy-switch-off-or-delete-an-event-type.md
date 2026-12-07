@@ -39,17 +39,15 @@ Use this page when you want a second meeting type that looks like an old one, wh
 | 4 | **Delete**: removes the meeting type (step 7) |
 
 4. Look at the card **Sales demo (30 min) (copy)** (marker 2 in Figure 2). The small grey badge **Off** is on it, and the card looks pale. A copy starts switched off, so nobody can book it until you are ready.
-5. Look at the switch on the card (marker 1). To stop bookings on any meeting type, click its switch. It turns grey, and a message says **Sales demo (30 min) (copy) is off. Its link shows "Page not found".** To start again, click the switch once more. A message says **Sales demo (30 min) (copy) is on.** Leave the copy switched off.
+5. Look at the switch on the card (marker 1). It is grey and the word next to it reads **Off**. To stop bookings on any meeting type, click its switch. It turns grey, the word changes to **Off**, and a message says **Sales demo (30 min) (copy) is off. Its link shows "Page not found".** To start again, click the switch once more. It turns dark green, the word changes to **On**, and a message says **Sales demo (30 min) (copy) is on.** Leave the copy switched off.
 
-   The word next to the switch always reads **On**. Look at the colour of the switch instead: dark green is on, grey is off. The badge **Off** also tells you.
-
-![Event types screen with the copy switched off. 1 the switch of the copy, 2 the Off badge.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/copy-switch-off-or-delete-an-event-type-02-switched-off.png)
+![Event types screen with the copy switched off. 1 the switch of the copy, reading Off, 2 the Off badge.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/copy-switch-off-or-delete-an-event-type-02-switched-off.png)
 
 *Figure 2. The copy, switched off.*
 
 | Marker | What it is |
 |---|---|
-| 1 | The switch: grey when the meeting type is off (step 5) |
+| 1 | The switch: grey, with the word **Off**, when the meeting type is off (step 5) |
 | 2 | **Off**: the badge that shows the meeting type is off (step 4) |
 
 > **Warning.** **Delete** cannot be undone. People who have the link see "Page not found". Only a meeting type that was never booked can be deleted. A meeting type with upcoming or past bookings cannot be deleted. Switch such a meeting type off instead.
@@ -119,4 +117,4 @@ If it still does not work, ask the person who manages your Benchpress Scheduler 
 
 *The people, names and links in the pictures are invented. They are not real.*
 
-*Checked against Benchpress Scheduler on 2026-12-07.*
+*Checked against Benchpress Scheduler on 2026-12-08.*

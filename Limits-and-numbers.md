@@ -36,7 +36,7 @@ This page has no steps. Each row names the screen where you meet the limit.
 | A customer's private booking link | Works until 7 days after the meeting ends. It stops working after the booking moves. The new link is in the **Moved:** email | See [The emails people receive](The-emails-people-receive) |
 | Tries from one visitor | 20 new bookings, 20 moves and 20 cancels in an hour. After that the page says **Too many tries** | The public booking page |
 | Bookings from one email address | At most 5 a day with the same host or team. After that the page says **Too many tries** | The public booking page. See [A customer cannot book](A-customer-cannot-book) |
-| Booking emails to one email address | At most 10 a day. Later ones are not sent, and the **Activity log** shows them as **Skipped** | See [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log) |
+| Booking emails to one email address | At most 10 a day. Later ones are not sent, and the **Activity log** shows them as **Skipped** | See [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log) |
 | Reminders on one event type | Up to 5 | The **Details** tab of the event type. See [Send reminder emails](Send-reminder-emails) |
 
 ## Pictures, files and reports

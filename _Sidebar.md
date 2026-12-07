@@ -101,7 +101,7 @@
 - [Connect Zoho CRM, Calendar and Meeting (with Benchpress)](Connect-Zoho-CRM-Calendar-and-Meeting-with-Benchpress)
 - [Choose how bookings are saved in Zoho CRM](Choose-how-bookings-are-saved-in-Zoho-CRM)
 - [Send booking news to another system (webhooks)](Send-booking-news-to-another-system-webhooks)
-- [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log)
+- [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log)
 - [Check that everything works](Check-that-everything-works)
 
 </details>

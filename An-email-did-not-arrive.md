@@ -53,7 +53,7 @@ The booking itself is still kept. Your customer still sees the confirmation on t
 
 **5. The step shows as Sending, Skipped or Failed in the log.** *The workspace admin checks this.*
 
-The **Integration log** lists every email that Benchpress Scheduler sent for a booking.
+The **Activity log** lists every email that Benchpress Scheduler sent for a booking.
 
 1. Open **Integrations** and click **Activity log**.
 2. Choose **Email** in the **Provider** box.
@@ -61,7 +61,7 @@ The **Integration log** lists every email that Benchpress Scheduler sent for a b
 4. Read the **Status** and the **Reason**. **Sent** means the mail service took the email. **Sending** means it is still on its way; if it stays like that for more than an hour, something is wrong. **Skipped** means it was not sent on purpose, and the **Reason** says why. **Failed** means the mail service refused it, and the **Reason** gives its answer. Write down the **Reason**.
 5. Once the email account works again, click **Retry** on a **Failed** row to send it again.
 
-See [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log). Send the number from the **Booking** column and the **Reason** to your Benchpress contact.
+See [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log). Send the number from the **Booking** column and the **Reason** to your Benchpress contact.
 
 **6. The booking is only a request.**
 
@@ -107,4 +107,4 @@ If it still does not work, ask the person who manages your Benchpress Scheduler 
 
 *The people, names and links in the pictures are invented. They are not real.*
 
-*Checked against Benchpress Scheduler on 2026-12-07.*
+*Checked against Benchpress Scheduler on 2026-12-08.*

@@ -105,4 +105,4 @@ If it still does not work, write to your Benchpress contact.
 
 *The people, names and links in the pictures are invented. They are not real.*
 
-*Checked against Benchpress Scheduler on 2026-12-07.*
+*Checked against Benchpress Scheduler on 2026-12-08.*

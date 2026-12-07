@@ -71,7 +71,7 @@ If it still does not work, write to your Benchpress contact.
 ## What to do next
 
 - [Connect Zoho CRM, Calendar and Meeting (with Benchpress)](Connect-Zoho-CRM-Calendar-and-Meeting-with-Benchpress)
-- [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log)
+- [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log)
 - [All pages of this guide](Home)
 
 *The people, names and links in the pictures are invented. They are not real.*

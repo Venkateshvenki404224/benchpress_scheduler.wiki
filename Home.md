@@ -220,7 +220,7 @@ The guide has nine parts. Hosts need Parts 1 to 5. Team managers add Part 6. The
 | [Connect Zoho CRM, Calendar and Meeting (with Benchpress)](Connect-Zoho-CRM-Calendar-and-Meeting-with-Benchpress) | Workspace admin | Know what the Zoho connection is for, that Benchpress connects it with you, and choose the right region with Benchpress |
 | [Choose how bookings are saved in Zoho CRM](Choose-how-bookings-are-saved-in-Zoho-CRM) | Workspace admin | Choose Lead, Contact, or Contact and Account, the lead source, and what a cancelled booking does; know that it applies once Zoho is linked |
 | [Send booking news to another system (webhooks)](Send-booking-news-to-another-system-webhooks) | Workspace admin | Explain a webhook in one sentence, add an address, choose the events, hand the signing secret to your developer, and send a test |
-| [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log) | Workspace admin | Open the log, filter it, read why a step was skipped or failed, and retry a failed step |
+| [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log) | Workspace admin | Open the log, filter it, read why a step was skipped or failed, and retry a failed step |
 | [Check that everything works](Check-that-everything-works) | Workspace admin, Hosts | Read the Health panel and the warnings on the Dashboard, and know what to do about each |
 
 ### Part 8. Reference
@@ -241,7 +241,7 @@ The guide has nine parts. Hosts need Parts 1 to 5. Team managers add Part 6. The
 |---|---|---|
 | [A time is missing from my booking page](A-time-is-missing-from-my-booking-page) | Workspace admin, Hosts, Team managers | Work down the real list of causes and fix the one that applies |
 | [A customer cannot book](A-customer-cannot-book) | Workspace admin, Hosts | Match the message your customer saw to its cause and the fix |
-| [An email did not arrive](An-email-did-not-arrive) | Workspace admin, Hosts | Check spam, the address, the "Email is not set up" warning and the Integration log, then ask Benchpress |
+| [An email did not arrive](An-email-did-not-arrive) | Workspace admin, Hosts | Check spam, the address, the "Email is not set up" warning and the Activity log, then ask Benchpress |
 | [I cannot sign in or open a screen](I-cannot-sign-in-or-open-a-screen) | Workspace admin, Hosts, Team managers | Reset a password, and understand "Not allowed" and "Page not found" |
 | [Common questions](Common-questions) | Workspace admin, Hosts, Team managers | Find short answers to about 20 questions, each linking to its task page |
 | [What this version does not do](What-this-version-does-not-do) | Workspace admin, Hosts, Team managers | Know what is not in the product today, so that nobody searches for it |

@@ -78,7 +78,7 @@ Use this page when you want another system, such as your own office tool, to be 
 
 You see the **Webhooks** card with your new webhook marked **On**, and the status at the top right counts it. The number goes up by one when you add a webhook.
 
-**Check yourself.** Did **Send test** say "Test sent"? Then the other system answered. Ask your developer to confirm that the practice message arrived. Then open [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log): the test shows there as **Webhook** with the status **Sent**.
+**Check yourself.** Did **Send test** say "Test sent"? Then the other system answered. Ask your developer to confirm that the practice message arrived. Then open [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log): the test shows there as **Webhook** with the status **Sent**.
 
 ## If something goes wrong
 
@@ -98,7 +98,7 @@ If it still does not work, ask your Benchpress contact.
 
 ## What to do next
 
-- [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log)
+- [Check what was sent, in the Activity log](Check-what-was-sent-in-the-Activity-log)
 - [See what is connected](See-what-is-connected)
 - [All pages of this guide](Home)
 
