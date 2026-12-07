@@ -1,4 +1,16 @@
-# Welcome to the Benchpress Scheduler user guide
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Venkateshvenki404224/benchpress_scheduler/main/.github/logo.svg" height="72" alt="Benchpress Scheduler">
+</p>
+<h1 align="center">Benchpress Scheduler user guide</h1>
+<p align="center">
+  <a href="Getting-started"><strong>Getting started</strong></a> ·
+  <a href="#find-your-role">Find your role</a> ·
+  <a href="#all-pages">All pages</a> ·
+  <a href="Common-questions">Common questions</a> ·
+  <a href="Get-help-from-Benchpress">Get help</a>
+</p>
+
+---
 
 Benchpress Scheduler lets your customers book a meeting with you from a link.
 
@@ -82,6 +94,7 @@ Find your row, open the page under **Start here**, then use the list for your ro
 - [How time zones work](How-time-zones-work)
 - [Add your privacy policy and a consent box](Add-your-privacy-policy-and-a-consent-box)
 - [See what is connected](See-what-is-connected)
+- [Check that everything works](Check-that-everything-works)
 - [See everyone's bookings and numbers](See-everyones-bookings-and-numbers)
 - [See your numbers in Reports](See-your-numbers-in-Reports)
 - [Export bookings to a spreadsheet](Export-bookings-to-a-spreadsheet)
@@ -152,7 +165,7 @@ The guide has nine parts. Hosts need Parts 1 to 5. Team managers add Part 6. The
 | [Copy, switch off or delete an event type](Copy-switch-off-or-delete-an-event-type) | Hosts | Duplicate an event type, switch its link off and on, hide it from your page, and delete it |
 | [Preview and share your booking link](Preview-and-share-your-booking-link) | Hosts | Preview the page your customer sees, copy the link for one event type, and share the page that lists all your event types |
 | [Send a link with the customer's details filled in](Send-a-link-with-the-customers-details-filled-in) | Hosts | Add a name, email and date to a link so the customer books in two or three taps |
-| [Put the booking page on your website](Put-the-booking-page-on-your-website) | Workspace admin, Hosts | Copy the code, hand it to the person who looks after your website, and list the website under the allowed sites |
+| [Put the booking page on your website](Put-the-booking-page-on-your-website) | Workspace admin, Hosts | Copy the code, hand it to the person who looks after your website, and have the admin list the website under **Allowed websites** first |
 | [Add a "Book a time" button to your website](Add-a-Book-a-time-button-to-your-website) | Workspace admin, Hosts | Choose between a button in the page and a floating button, and copy the right code |
 
 ### Part 4. What your customers see
@@ -185,7 +198,7 @@ The guide has nine parts. Hosts need Parts 1 to 5. Team managers add Part 6. The
 | Page | Who it is for | After this page you can |
 |---|---|---|
 | [See your team](See-your-team) | Hosts, Team managers | Open your team, see who is in it and who the manager is |
-| [Change who is in your team](Change-who-is-in-your-team) | Workspace admin, Team managers | Add a member, tick who is a manager, remove a member; know that Benchpress creates a new team with you |
+| [Change who is in your team](Change-who-is-in-your-team) | Workspace admin, Team managers | Add a member, tick who is a manager, remove a member (admin only); change the team's name (managers too); know that Benchpress creates a new team with you |
 | [Share one link for the whole team (round robin)](Share-one-link-for-the-whole-team-round-robin) | Team managers | Create a team event type that gives each booking to one team member in turn, add the hosts and share the link |
 | [Choose who gets the next booking](Choose-who-gets-the-next-booking) | Team managers | Set priority and weight per host on the event type's **Team** tab and explain the rule in plain words |
 | [Have several hosts join the same meeting](Have-several-hosts-join-the-same-meeting) | Team managers | Create a Collective event type and know a time shows only when every included host is free |
@@ -203,11 +216,12 @@ The guide has nine parts. Hosts need Parts 1 to 5. Team managers add Part 6. The
 | [Add your privacy policy and a consent box](Add-your-privacy-policy-and-a-consent-box) | Workspace admin | Add a privacy policy address and consent text, and find the "Powered by" switch (it is a separate setting) |
 | [See everyone's bookings and numbers](See-everyones-bookings-and-numbers) | Workspace admin | See all bookings in the workspace, filter by host, and read the report by host |
 | [See what is connected](See-what-is-connected) | Workspace admin | Read the Integrations screen, know what each status word means, and know that Jitsi video works with no setup |
-| [Connect Google Calendar, Meet and Gmail (with Benchpress)](Connect-Google-Calendar-Meet-and-Gmail-with-Benchpress) | Workspace admin | Know what the Google connection is for, what Benchpress needs from you, and what the card looks like before the connection is made |
-| [Connect Zoho CRM, Calendar and Meeting (with Benchpress)](Connect-Zoho-CRM-Calendar-and-Meeting-with-Benchpress) | Workspace admin | Know what the Zoho connection is for, choose the right region with Benchpress, and what the card looks like before the connection is made |
+| [Connect Google Calendar, Meet and Gmail (with Benchpress)](Connect-Google-Calendar-Meet-and-Gmail-with-Benchpress) | Workspace admin, Hosts | Know what the Google connection is for, that Benchpress connects it with you, and what each host's own Google card shows |
+| [Connect Zoho CRM, Calendar and Meeting (with Benchpress)](Connect-Zoho-CRM-Calendar-and-Meeting-with-Benchpress) | Workspace admin | Know what the Zoho connection is for, that Benchpress connects it with you, and choose the right region with Benchpress |
 | [Choose how bookings are saved in Zoho CRM](Choose-how-bookings-are-saved-in-Zoho-CRM) | Workspace admin | Choose Lead, Contact, or Contact and Account, the lead source, and what a cancelled booking does; know that it applies once Zoho is linked |
 | [Send booking news to another system (webhooks)](Send-booking-news-to-another-system-webhooks) | Workspace admin | Explain a webhook in one sentence, add an address, choose the events, hand the signing secret to your developer, and send a test |
-| [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log) | Workspace admin | Open the log, filter it, and read why a step was skipped or failed |
+| [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log) | Workspace admin | Open the log, filter it, read why a step was skipped or failed, and retry a failed step |
+| [Check that everything works](Check-that-everything-works) | Workspace admin, Hosts | Read the Health panel and the warnings on the Dashboard, and know what to do about each |
 
 ### Part 8. Reference
 

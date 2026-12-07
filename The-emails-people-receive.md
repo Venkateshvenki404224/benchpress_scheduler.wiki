@@ -1,4 +1,4 @@
-Use this page when you want to know which emails Benchpress Scheduler sends, who gets each one, and what is in it. At the end, you know the seven kinds of email and the links and buttons each one holds. Time needed: about 5 minutes.
+Use this page when you want to know which emails Benchpress Scheduler sends, who gets each one, and what is in it. At the end, you know the kinds of email and the links and buttons each one holds. Time needed: about 5 minutes.
 
 **Who:** Hosts and the workspace admin. Customers get the emails; you can show them this page when they ask what an email is.
 
@@ -6,7 +6,7 @@ This page has no steps. The pictures show emails sent in the practice workspace.
 
 > **In plain words.**
 > - An *invitee* is the customer who books a time with you.
-> - A *booking link* is the private web address in an email that lets one customer move or cancel their own booking. A new link is made when a booking moves.
+> - The *private links* **Reschedule** and **Cancel booking** in an email let one customer move or cancel their own booking. A new link is made when a booking moves.
 > - The **orange circles with numbers** on the pictures are *markers*. Each number matches a number in the key under the picture.
 > - The line **Demo data. Invented people and companies.** at the foot of each email picture is the practice workspace's own footer text (an *email footer*, set under **Branding**). Your own workspace shows your footer, or none. The names in the pictures (such as Demo Host One and Kavya Sampleton) are practice data. They are invented. In your own workspace, you see your own names.
 
@@ -21,8 +21,10 @@ Emails are sent from your workspace, with your name, your logo and your colours.
 | Request received | The customer | The customer asks for a time on an event type that **Needs my confirmation** | **Request received:** |
 | Please answer | The host | The same request. The host reads it and answers it | **Please answer:** |
 | Moved | The customer, and the host | A booking is moved to another time | **Moved:** |
+| Request moved | The customer, and the host | A request that the host has not answered yet is moved to another time | **Request moved:** |
 | Cancelled | The customer, and the host | A booking is cancelled, or a host declines a request | **Cancelled:** |
 | Reminder | The customer, the host, or both | A reminder time that the host set on the event type | **Reminder:** |
+| Connect again | The host | Google or Zoho stopped accepting the host's calendar connection | **Connect your Google account again** (or Zoho) |
 
 A confirmation email always goes out. Reminders go out only when the host has added them. To set them up, see [Send reminder emails](Send-reminder-emails).
 
@@ -43,7 +45,7 @@ The customer gets this email after a booking. Figure 1 shows it.
 | 3 | **Reschedule**: opens the **Your booking** screen. The customer clicks **Reschedule** there to pick another time |
 | 4 | **Cancel booking**: opens the same **Your booking** screen. The customer clicks **Cancel booking** there to cancel |
 
-The email holds four facts: **What**, **When**, **Who** and **Where**. The time is written with its time zone. In Figure 1 it is `Asia/Calcutta, IST`. The booking page may write the same zone as `Asia/Kolkata`. Both mean India time. A calendar invite is attached. The customer opens it to add the meeting to their calendar.
+The email holds four facts: **What**, **When**, **Who** and **Where**. The time is written with its time zone and its difference from GMT. In Figure 1 it is `Asia/Kolkata, GMT+5:30`, India time. A calendar invite is attached. The customer opens it to add the meeting to their calendar.
 
 The real email also holds a line that prints the **Join meeting** address as text, in case the button does not work. The picture leaves out that line, and the meeting address under **Where**, so that no private link shows. Every line that prints a meeting or booking address is left out of the pictures in the same way.
 
@@ -84,7 +86,7 @@ The real host email also has a line, **If the button does not work, open this ad
 
 ## Requests, cancellations and reminders
 
-These emails use the same layout as the three in Figures 1 to 3. This is what each one says.
+These emails use the same layout as the three in Figures 1 to 3. This is what each one says. The names in bold are the headings inside each email.
 
 - **Request received** goes to the customer. It says: "Thanks, name. Host name will confirm this time. You will get an email when they do." It holds the links **Reschedule** and **Cancel request**.
 - **A booking needs your answer** goes to the host. It says who asked for which event type and day. The button is **Answer request**.
@@ -92,6 +94,11 @@ These emails use the same layout as the three in Figures 1 to 3. This is what ea
 - **Booking cancelled** goes to the host. It says who cancelled the booking. The button is **Open booking**.
 - When a host declines a request, the customer gets the **Meeting cancelled** email.
 - When a host accepts a request, the customer gets the confirmation email in Figure 1.
+- **Your request has moved** goes to the customer when a request that is still waiting moves to another time. It says: "Your request to host name has a new time. They still need to accept it. You will get an email when they do." It holds the links **Reschedule** and **Cancel request**, and no calendar invite yet. The host gets **A request was moved**, which says the request still needs an answer.
+
+## The email when a calendar stops working
+
+When Google or Zoho stops accepting a host's calendar connection, the host gets an email with the subject **Connect your Google account again** (or Zoho). It says that until the host connects again, people can book times when the host's calendar is busy, and new bookings do not appear in the calendar. The booking links keep working. The button is **Open Integrations**. See [Check that everything works](Check-that-everything-works).
 
 For the times of reminders, see [Send reminder emails](Send-reminder-emails).
 

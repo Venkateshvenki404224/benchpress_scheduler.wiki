@@ -88,7 +88,7 @@ Use this page when you want customers to book with your team and not with one na
 | 2 | The new card, **Onboarding call** |
 | 3 | The link line. **Copy link** is at its end. Click it to copy the link |
 
-18. Open the link in a new browser window to see what your customer sees. Figure 4 shows the same kind of page for the seeded **Support call**. The team's name (marker 1) is shown as the owner. There is no host's name.
+18. Open the link in a new browser window to see what your customer sees. Figure 4 shows the same kind of page for the practice **Support call**. The team's name (marker 1) is shown as the owner. There is no host's name.
 19. Look at the line under the title (marker 2).
 
    The line "Answered by the next host in turn." is the description that was typed for the Support call. Benchpress does not add it to every round robin link. Your **Onboarding call** shows its own description, or none.
@@ -125,7 +125,7 @@ When you open the link, you see the team's name and the times (Figure 4).
 
 **Who is this for? only offers Me.**
 
-You are not in a team yet. Ask the person who manages your Benchpress Scheduler workspace to put you in the team.
+Only a team manager or the workspace admin can make team meeting types. You are not the manager of a team, or not in a team yet. When you hold the mouse over **Round robin** or **Collective**, the screen says why: **Only a team manager or an admin can make team event types.** or **You are not in a team yet.** Ask the workspace admin.
 
 **The link shows no times.**
 

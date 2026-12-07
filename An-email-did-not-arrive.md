@@ -2,7 +2,7 @@ Use this page when a customer says they got no email from you, when you got no e
 
 **Who:** Hosts, team managers and the person who runs the workspace.
 
-**If you run the workspace:** cause 4 and cause 5 are yours to check. They are marked.
+**If you run the workspace:** cause 4 and cause 5 are yours to check. They are marked. The **Health** panel on **Integrations** shows most of them at a glance. See [Check that everything works](Check-that-everything-works).
 
 This page has no pictures. It names the words you see on the screen in bold.
 
@@ -43,7 +43,7 @@ Emails are sent soon after the booking. A customer's mail service can take longe
 
 **4. The workspace is not set up to send email.** *The workspace admin checks this.*
 
-Open the **Dashboard**. If email cannot be sent, a red box at the top of the screen says **Email is not set up**. Under it the screen says that confirmations and reminders cannot be sent until an admin adds an outgoing email account. A person who is not an admin also reads **Ask the person who manages this site.**
+Open the **Dashboard**. If email cannot be sent, a red box at the top of the screen says **Email is not set up**. If emails were refused, a box says how many **booking emails were not delivered** in the last 7 days. Under it the screen says that confirmations and reminders cannot be sent until an admin adds an outgoing email account. A person who is not an admin also reads **Ask the person who manages this site.**
 
 1. Look at the top of the **Dashboard** for the red box.
 2. If it is there, write down the words in it.
@@ -51,14 +51,15 @@ Open the **Dashboard**. If email cannot be sent, a red box at the top of the scr
 
 The booking itself is still kept. Your customer still sees the confirmation on the screen. Only the email is missing.
 
-**5. The step shows as Skipped or Failed in the log.** *The workspace admin checks this.*
+**5. The step shows as Sending, Skipped or Failed in the log.** *The workspace admin checks this.*
 
 The **Integration log** lists every email that Benchpress Scheduler sent for a booking.
 
 1. Open **Integrations** and click **Activity log**.
 2. Choose **Email** in the **Provider** box.
 3. Look at the **When** column to find the rows of your booking. Newest rows come first. The **Booking** column shows the number of the booking.
-4. Read the **Status** and the **Reason**. **Sent** means the email went out. **Skipped** or **Failed** means it did not. Write down the **Reason**.
+4. Read the **Status** and the **Reason**. **Sent** means the mail service took the email. **Sending** means it is still on its way; if it stays like that for more than an hour, something is wrong. **Skipped** means it was not sent on purpose, and the **Reason** says why. **Failed** means the mail service refused it, and the **Reason** gives its answer. Write down the **Reason**.
+5. Once the email account works again, click **Retry** on a **Failed** row to send it again.
 
 See [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log). Send the number from the **Booking** column and the **Reason** to your Benchpress contact.
 

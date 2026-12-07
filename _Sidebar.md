@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Home](Home)** · **[Getting started](Getting-started)**
 
 **Start here, by role**
 - A host: [Your day as a host](Your-day-as-a-host)
@@ -102,6 +102,7 @@
 - [Choose how bookings are saved in Zoho CRM](Choose-how-bookings-are-saved-in-Zoho-CRM)
 - [Send booking news to another system (webhooks)](Send-booking-news-to-another-system-webhooks)
 - [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log)
+- [Check that everything works](Check-that-everything-works)
 
 </details>
 

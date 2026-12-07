@@ -40,8 +40,8 @@ Use this page when you want to know everything about one booking: who booked, wh
 *About the time (marker 2).* The time is in your own zone. The zone is written under the time, here `Asia/Kolkata`. A customer in another zone sees another clock time for the same meeting. To change your zone, see [Set up your profile](Set-up-your-profile-time-zone-and-clock).
 
 6. Scroll down in the details. Use the mouse wheel, or drag two fingers on a touchpad. The lower part comes into view (Figure 2).
-7. Look at **Answers** (marker 1 in Figure 2). It lists each question and the answer your customer typed. In Figure 2, **Company Name** has the answer `Pretendson Studio`.
-8. Look at **Integrations** (marker 2). It lists what was sent about the booking, one row each. An email row has a badge, such as **Sent**, and a short line under it. A calendar row or a Zoho row says **Skipped** and a short reason when your workspace has not set it up. A **Webhook** row says **Sent** when news of the booking was passed on to another system. See [Send booking news to another system](Send-booking-news-to-another-system-webhooks).
+7. Look at **Answers** (marker 1 in Figure 2). It lists each question and the answer your customer typed. In Figure 2, **Company name** has the answer `Pretendson Studio`.
+8. Look at **Integrations** (marker 2). It lists what was sent about the booking, one row each. An email row has a badge and a short line under it. **Sending** means the email is on its way. It turns to **Sent** once the mail service has taken it. **Failed** means the mail service refused it; the line under it says why. A calendar row or a Zoho row says **Skipped** and a short reason when your workspace has not set it up. A **Webhook** row says **Sent** when news of the booking was passed on to another system. See [Send booking news to another system](Send-booking-news-to-another-system-webhooks).
 9. Look at **History** (marker 3). It lists who did what and when. In Figure 2, **Created** is by Lena Pretendson and **Accepted** is by Demo Host One. Each line has a day and a time.
 
 ![Booking's details, lower part. 1 Answers, 2 Integrations, 3 History.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/bookings/read-a-bookings-details-02-drawer-lower.png)
@@ -51,7 +51,7 @@ Use this page when you want to know everything about one booking: who booked, wh
 | Marker | What it is |
 |---|---|
 | 1 | **Answers**: the question and what your customer typed (step 7) |
-| 2 | **Integrations**: what was sent about the booking, with a status for each (step 8) |
+| 2 | **Integrations**: what was sent about the booking, with a status for each (step 8). The practice workspace keeps its emails and sends none, so its email rows stay at **Sending**. In your own workspace they turn to **Sent** |
 | 3 | **History**: who did what and when (step 9) |
 
 10. Close the details. Click the cross at the top right of the panel. You are back on **Bookings**.
@@ -77,6 +77,10 @@ The meeting type has no questions besides name and email. Questions are added on
 **An Integrations row says Skipped.**
 
 The row says why in a short line. It means that step was not done for this booking. It is not a fault of the booking.
+
+**An email row says Failed, or stays at Sending for more than an hour.**
+
+The email did not reach the customer. Read the short line under it. Ask the workspace admin to look at **Health** on **Integrations**. See [Check that everything works](Check-that-everything-works) and [An email did not arrive](An-email-did-not-arrive).
 
 **The time is not the time my customer sees.**
 

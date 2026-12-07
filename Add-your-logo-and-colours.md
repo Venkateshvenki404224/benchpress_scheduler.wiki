@@ -15,7 +15,7 @@ Use this page when you want your customers to see your name, your logo and your 
 ## Before you begin
 
 - Sign in as the workspace admin. See [Sign in and sign out](Sign-in-and-sign-out).
-- Have your logo ready as a PNG, JPG or WebP picture under 2 MB. A favicon can also be a small icon file.
+- Have your logo ready as a PNG, JPG or GIF picture under 2 MB. The favicon (the small picture on the browser tab) must be one of these kinds too.
 - Know that **Save** changes the look for everyone at once: the host screens and every booking page. The steps show you how to try colours first, without saving.
 
 > **Important.** Benchpress adds your first logo with you during onboarding. This page shows how to look at your brand, try other colours, and replace a picture later.
@@ -38,7 +38,7 @@ Use this page when you want your customers to see your name, your logo and your 
 | 4 | **Dark logo**: the picture for dark backgrounds. Optional |
 | 5 | **Favicon**: the small square picture for the browser tab |
 
-> **Tip.** To use another logo, click **Replace** on its card and choose the file on your computer. A message says **Image uploaded. Save to keep it.** The new picture shows on the card. It is not kept until you click **Save** (step 8). Click **Remove** to take a picture away. If the file is too big or the wrong kind, a message says **Choose a PNG, JPG or WebP image under 2 MB.**
+> **Tip.** To use another logo, click **Replace** on its card and choose the file on your computer. A message says **Image uploaded. Save to keep it.** The new picture shows on the card. It is not kept until you click **Save** (step 8). Click **Remove** to take a picture away. If the file is too big or the wrong kind, a message says **Choose a PNG, JPG or GIF image under 2 MB.**
 
 4. Look at **Primary colour** (marker 1 in Figure 2). Click one of the round swatches. The swatch you click shows a tick. To use your own brand colour, type its code in the colour box instead (marker 3).
 
@@ -110,7 +110,7 @@ The colour code is not in the right form. Type `#` and then six letters or digit
 
 A box is empty or wrong. Look for the box with the red words, fix it, and click **Save** again.
 
-**A message says "Choose a PNG, JPG or WebP image under 2 MB."**
+**A message says "Choose a PNG, JPG or GIF image under 2 MB."**
 
 The file is too big or not a picture of the right kind. Make it smaller, or save it as a PNG, and choose it again.
 

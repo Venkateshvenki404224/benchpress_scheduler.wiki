@@ -35,14 +35,18 @@ This page has no steps. Each row names the screen where you meet the limit.
 | A request that nobody answers | Expires after 48 hours by default | See [Accept or decline a request](Accept-or-decline-a-booking-request) |
 | A customer's private booking link | Works until 7 days after the meeting ends. It stops working after the booking moves. The new link is in the **Moved:** email | See [The emails people receive](The-emails-people-receive) |
 | Tries from one visitor | 20 new bookings, 20 moves and 20 cancels in an hour. After that the page says **Too many tries** | The public booking page |
+| Bookings from one email address | At most 5 a day with the same host or team. After that the page says **Too many tries** | The public booking page. See [A customer cannot book](A-customer-cannot-book) |
+| Booking emails to one email address | At most 10 a day. Later ones are not sent, and the **Activity log** shows them as **Skipped** | See [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log) |
+| Reminders on one event type | Up to 5 | The **Details** tab of the event type. See [Send reminder emails](Send-reminder-emails) |
 
 ## Pictures, files and reports
 
 | What | Limit | Where you meet it |
 |---|---|---|
-| Photo or logo | A PNG, JPG or WebP file under 2 MB. A favicon may also be an ICO or GIF file | **Settings** for your photo. **Branding** for the logo. See [Add your logo and colours](Add-your-logo-and-colours) |
+| Photo, logo or favicon | A PNG, JPG or GIF file under 2 MB | **Settings** for your photo. **Branding** for the logo. See [Add your logo and colours](Add-your-logo-and-colours) |
 | Export of bookings | Up to 10,000 rows in one CSV file | **Export CSV** on the **Reports** screen. See [Export bookings to a spreadsheet](Export-bookings-to-a-spreadsheet) |
 | Team counts table | The last 30 days | The team page. See [Check how bookings were shared](Check-how-bookings-were-shared-out) |
+| Numbers in **Reports** | Can be up to 60 seconds behind for a meeting that ended a moment ago. A new, moved or cancelled booking shows at once | **Reports**. See [See your numbers in Reports](See-your-numbers-in-Reports) |
 
 ## What to do next
 

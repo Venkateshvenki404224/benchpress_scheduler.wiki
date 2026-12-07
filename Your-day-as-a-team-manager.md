@@ -8,7 +8,7 @@ Use this page when you look after a team of hosts who share bookings. At the end
 
 > **In plain words.**
 > - A *team* is a group of hosts who share bookings under one link.
-> - A *team manager* is a host who may change the team: who is in it and which meeting types it offers.
+> - A *team manager* is a host who looks after a team: its name, its description and the meeting types it offers. Only the workspace admin changes who is in it.
 > - *Round robin* means the next booking goes to the next free host by a written rule. The team page shows the rule in words.
 > - The **orange circles with numbers** on the pictures are *markers*. Each number matches a number in the key under the picture.
 > - The orange **Demo data** label and the names in the pictures (such as Demo Host One) are practice data on most pictures. They are invented. In your own workspace, you see your own names.
@@ -24,7 +24,7 @@ Sign in. See [Sign in and sign out](Sign-in-and-sign-out). Open **Teams** in the
 | Marker | What it is |
 |---|---|
 | 1 | **Members**: everyone in the team. A green **Manager** tag marks the managers. The others carry a **Member** tag |
-| 2 | **Edit**: click it to change the team's name, its description and its members. Only a manager or the workspace admin sees this button |
+| 2 | **Edit**: click it to change the team's name and its description. Only a manager or the workspace admin sees this button. Only the admin can change the members |
 | 3 | **Bookings per host, last 30 days**: for each host, the **Priority**, the **Weight** and the number of bookings. Under the table, a short text says in words who gets the next booking |
 
 A host who is only a member sees the same page without **Edit**.
@@ -32,7 +32,7 @@ A host who is only a member sees the same page without **Edit**.
 ## What you do here
 
 - **See who is in your team and who gets bookings.** Read the **Members** panel (marker 1). See [See your team](See-your-team).
-- **Add or remove a person, or make someone a manager.** Click **Edit** (marker 2). See [Change who is in your team](Change-who-is-in-your-team).
+- **Add or remove a person, or make someone a manager.** Only the workspace admin can do this. Ask the admin. See [Change who is in your team](Change-who-is-in-your-team).
 - **Make one link for the whole team.** Make a team meeting type. See [Share one link for the whole team (round robin)](Share-one-link-for-the-whole-team-round-robin).
 - **Choose who gets the next booking.** Set the priority and weight of each host. See [Choose who gets the next booking](Choose-who-gets-the-next-booking).
 - **Let several hosts join the same meeting.** See [Have several hosts join the same meeting](Have-several-hosts-join-the-same-meeting).

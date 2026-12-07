@@ -42,7 +42,9 @@ Use this page when you want to book a meeting from a link you were sent. At the 
 
    The confirmation and your private links are sent to this address. Check that it has no typing mistake.
 8. Answer any other questions on the form. A host can add questions. If a question must be answered, the form says **This answer is needed.** under it. The practice meeting in Figure 2 has no other questions.
-9. Tap **Confirm** (marker 4). Tap it once. The next screen opens after a moment.
+9. Tap **Confirm** (marker 4). Tap it once. The next screen opens after a moment. If you tap **Confirm** within a few seconds of opening the page, the page waits a moment before it sends. That is normal.
+
+   Some businesses add a short check right before **Confirm** that shows you are a person, not a program. If you see it, tick it or wait until it says you passed, then tap **Confirm**.
 
 ![Details form on a phone, filled in. 1 the chosen time, 2 Name, 3 Email, 4 Confirm.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/customers/book-a-meeting-02-your-details.png)
 
@@ -101,7 +103,7 @@ You see the confirmation screen (Figure 3) with:
 
 A confirmation is sent to the address you typed. Its subject starts with **Confirmed:**, for example `Confirmed: Intro call (30 min) with Demo Host One on Mon 7 Dec`. It has your private links **Reschedule** and **Cancel booking**.
 
-The email comes from your host's name. The address behind the name is your host's own address or an address of the business, and replies go to your host. In your inbox the sender shows your host's name, for example `Demo Host One`. The subject starts with **Confirmed:** and then names the meeting, your host and the day, as in the example in the section "What you should see". Search your inbox for **Confirmed:** or for your host's name. At the bottom the email says **Powered by Benchpress Scheduler**, but that name is not the sender. If you cannot find it, look in your spam folder.
+The email comes from your host's name. The address behind the name is your host's own address or an address of the business, and replies go to your host. In your inbox the sender shows your host's name, for example `Demo Host One`. Search your inbox for **Confirmed:** or for your host's name. At the bottom the email says **Powered by Benchpress Scheduler**, but that name is not the sender. If you cannot find it, look in your spam folder.
 
 You may cancel or move the booking at any time before it takes place. Benchpress Scheduler sets no last moment for it. Please tell your host early, so the time can go to someone else.
 
@@ -135,9 +137,13 @@ The screen adds `This meeting needs at least` some length of time `of notice. Pl
 2. Tap a later time or a later day.
 3. Tap **Confirm** again.
 
+**The form says "Please complete the check, then confirm again."**
+
+The check before **Confirm** was not done, or it failed. Tick the check again, wait until it says you passed, and tap **Confirm**.
+
 **The screen says "Too many tries. Please wait a few minutes and try again."**
 
-The page counts how often a booking is tried from one place. Wait a few minutes. Then tap **Confirm** again.
+The page counts how often a booking is tried from one place. One email address can also book the same host or team at most 5 times a day. Wait a few minutes. Then tap **Confirm** again. If you have already booked 5 times today with this host, ask the host.
 
 **The screen says "We could not send your booking."**
 
@@ -145,7 +151,7 @@ Your phone may have lost its connection. Your answers are kept. Check your conne
 
 **I do not see the confirmation in my email.**
 
-The confirmation is also on the screen after you tap **Confirm**. Look in your spam folder. If it is not there, ask the host. Use the way you got the link: the person who sent it, or the contact details on the website where you found it.
+The confirmation is also on the screen after you tap **Confirm**. Look in your spam folder. If it is not there, ask the host.
 
 If it still does not work, ask your host. Use the same way you got the link: the person who sent it, or the contact details on the website where you found it.
 

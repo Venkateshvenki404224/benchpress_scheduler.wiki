@@ -4,7 +4,7 @@ Use this page when you want to know how many bookings you had, how many meetings
 
 **What you see depends on your role.** A host sees their own bookings. A team manager sees their own bookings and the bookings of the meeting types of the teams they manage. If you run the workspace, you see everyone's bookings. The pictures on this page are those of a team manager, Demo Host One. A host without a team does not see the **Team** and **Host** boxes and the **By host** list.
 
-> **Quick version.** Open **Reports** (step 1). Look at the period at the top (step 2). Change **Period** if you need another one (step 3). Read the tiles (steps 4 to 8), the chart (step 9) and the lists by meeting type and by host (steps 10 and 11). Read the busiest days and hours (steps 12 to 14). The Steps section shows each screen.
+> **Quick version.** Open **Reports** (step 1). Look at the period at the top (step 2). Change **Period** if you need another one (step 3). Read the tiles (steps 6 to 8), the chart (step 9) and the lists by meeting type and by host (steps 10 and 11). Read the busiest days and hours (steps 12 to 14). The Steps section shows each screen.
 
 > **In plain words.**
 > - A *booking* is a time that a customer chose with you. It counts on the day of its meeting, whether or not the meeting has taken place yet.
@@ -125,7 +125,7 @@ You chose **Custom range** and did not choose both dates.
 
 **A number is different from what I counted by hand.**
 
-The tiles count bookings by the day of the meeting, in the time zone named at the foot of the page. A meeting late in the evening can fall on the next day in another zone. A meeting that is still to come is a booking but not yet a meeting held. For the bookings behind a number, see [Find a booking](Find-a-booking).
+The tiles count bookings by the day of the meeting, in the time zone named at the foot of the page. A meeting late in the evening can fall on the next day in another zone. A meeting that is still to come is a booking but not yet a meeting held. A meeting that ended in the last minute can take up to 60 seconds to count as held. A new, moved or cancelled booking shows at once. For the bookings behind a number, see [Find a booking](Find-a-booking).
 
 If it still does not work, ask the person who manages your Benchpress Scheduler workspace.
 

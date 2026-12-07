@@ -16,7 +16,7 @@ Use this page when you want your customers to see your name, photo and a short n
 ## Before you begin
 
 - Sign in. See [Sign in and sign out](Sign-in-and-sign-out).
-- Have a picture of yourself ready on your computer. It must be a PNG, JPG or WebP file under 2 MB. Skip this if you do not want a photo.
+- Have a picture of yourself ready on your computer. It must be a PNG, JPG or GIF file under 2 MB. Skip this if you do not want a photo.
 - Think of one or two sentences about you for the **Bio** box. It is shown to your customers.
 
 ## Steps
@@ -99,7 +99,7 @@ Someone else uses that link name. The word "slug" in the message means the link 
 
 The link name has a capital letter, a space or another sign. Type it again with only lower-case letters, numbers and hyphens.
 
-**The screen says "Choose a PNG, JPG or WebP image under 2 MB."**
+**The screen says "Choose a PNG, JPG or GIF image under 2 MB."**
 
 The file you chose is the wrong kind or too big. Choose another picture.
 

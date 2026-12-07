@@ -20,15 +20,15 @@ Use this page when you want to set the week start, the clock style, and the star
 
 ## Steps
 
-1. Open **Workspace** in the menu at the side of the screen. It is the eleventh and last icon, a building. The **Workspace** screen opens, with the words "Defaults for everyone in this workspace".
+1. Open **Workspace** in the menu at the side of the screen. It is the eleventh and last icon, a building. The **Workspace** screen opens, with the words "Settings for the whole workspace".
 2. Look at the **Time** panel (Figure 1). It has three settings:
    - **Default time zone** (marker 1) shows the zone here, UTC.
    - **Week starts on** (marker 2) shows the first day in calendars, here Monday.
    - **Time format** (marker 3) shows 12 hour or 24 hour, here 12 hour.
 
-   To change one, click it and choose another value. The words under **Time** say "New hosts and booking pages start from these." The next box explains what that really means for the zone.
+   To change one, click it and choose another value. A short line under each box says what it does. The next box explains the time zone.
 
-   If your people work in India, change **UTC** to **Asia/Kolkata** now. The zone decides what "today" means in lists and reports. Leave the other two as they are if they suit you.
+   The time zone is always filled in. A new workspace starts with the zone Benchpress set up, or **Asia/Kolkata**. The practice workspace in the pictures uses UTC. If your people work in India and the box says something else, choose **Asia/Kolkata**. Leave the other two as they are if they suit you.
 
 ![Workspace screen, Time panel. 1 Default time zone, 2 Week starts on, 3 Time format.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/set-workspace-defaults-01-time.png)
 
@@ -36,13 +36,13 @@ Use this page when you want to set the week start, the clock style, and the star
 
 | Marker | What it is |
 |---|---|
-| 1 | **Default time zone**: used only when nothing else sets a zone |
-| 2 | **Week starts on**: the first day of the week in calendars |
-| 3 | **Time format**: **12 hour** or **24 hour** |
+| 1 | **Default time zone**: decides what "today" is for a person who signs in but takes no bookings. Hosts and customers always use their own zone |
+| 2 | **Week starts on**: the first day of the week on booking pages, in weekly hours and in weekly booking limits |
+| 3 | **Time format**: **12 hour** or **24 hour**, for booking pages, emails to customers, and hosts who have not chosen their own |
 
-> **Important.** The words under **Time** say "New hosts and booking pages start from these." That is not quite true for the time zone. Each person sets their own zone in their own settings. Your customers see times in their own zone. The **Default time zone** is a fallback. Benchpress uses it to decide what "today" means in the lists and reports, for a person who has not set a zone of their own. So pick the zone where most of your people work. If everyone has set their own zone, it changes almost nothing. It does not fill in a zone for a new person, and it does not set the zone of a booking page. See [How time zones work](How-time-zones-work).
+> **Important.** Each host sets their own zone in their own settings. Your customers see times in their own zone. The **Default time zone** is only a fallback. It decides what "today" means on the **Dashboard**, in **Bookings** and in **Reports** for a person who signs in but takes no bookings. Pick the zone where most of your people work. It does not fill in a zone for a new person, and it does not set the zone of a booking page. See [How time zones work](How-time-zones-work).
 
-3. Look at the **Booking rules** panel (Figure 2). It says "Defaults for new event types." **Minimum notice** (marker 1) is in minutes, here 60. **Booking window** (marker 2) is in days, here 30. A new event type starts with these two numbers. You can change them on each event type later.
+3. Look at the **Booking rules** panel (Figure 2). It says "Defaults for new event types". **Minimum notice** (marker 1) is in minutes, here 60. **Booking window** (marker 2) is in days, here 30. A new event type starts with these two numbers. You can change them on each event type later.
 4. Click **Save** (marker 3). Click it once. If you changed nothing, the values stay the same.
 
 ![Workspace screen, Booking rules panel. 1 Minimum notice, 2 Booking window, 3 Save.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/set-workspace-defaults-02-booking-rules.png)
@@ -57,7 +57,9 @@ Use this page when you want to set the week start, the clock style, and the star
 
 5. Look for the message **Workspace settings saved**. It shows for a short time. The screen keeps the values you set. Nothing is undone.
 
-> **Tip.** The **Booking pages** panel at the bottom of the screen holds the privacy policy address, the consent text and the **Powered by** line. See [Add your privacy policy and a consent box](Add-your-privacy-policy-and-a-consent-box).
+> **Tip.** The **Booking pages** panel at the bottom of the screen holds the privacy policy address, the consent text, the **Powered by** line and **Allowed websites**. See [Add your privacy policy and a consent box](Add-your-privacy-policy-and-a-consent-box). **Allowed websites** lists the websites that may show your booking page inside their own pages, one per line. Empty means no other site can. See [Put the booking page on your website](Put-the-booking-page-on-your-website).
+
+The practice (demo) data is loaded and reset by Benchpress. You do not see a panel for it on this screen.
 
 ## What you should see
 
@@ -82,7 +84,7 @@ The **Default time zone** box is empty. Click it and choose a zone.
 
 **You cannot find your time zone.**
 
-Type the name of a city or region in the box. India time may be listed as **Asia/Calcutta**. It is the same zone as **Asia/Kolkata**.
+Type the name of a city, region or country in the box. India time is listed as **Asia/Kolkata**. Typing `Calcutta` or `India` finds it too.
 
 **You do not see Workspace in the menu.**
 

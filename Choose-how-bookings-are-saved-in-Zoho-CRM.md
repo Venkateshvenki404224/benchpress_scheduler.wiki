@@ -11,7 +11,7 @@ Use this page when you want to choose how a booking is written to Zoho CRM. At t
 > - The **orange circles with numbers** on the picture are *markers*. Each number matches a number in the text.
 > - The orange **Demo data** label and the names in the picture (such as Demo Co Consulting) are practice data. They are invented. In your own workspace, you see your own name.
 
-Benchpress connects Zoho with your workspace together with you during onboarding. Until then the card says **Not configured**. You can take bookings with Jitsi video links in the meantime.
+Benchpress connects Zoho with your workspace together with you during onboarding. Until then the Zoho card on **Integrations** says **Not connected**. You can take bookings with Jitsi video links in the meantime.
 
 ## Before you begin
 

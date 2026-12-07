@@ -51,9 +51,9 @@ A host sees the same meetings on the host screens in the host's own zone. Figure
 
 A meeting that a customer in India books for 9:00 in the morning of their clock shows on this screen at the matching London time. It is the same meeting.
 
-## India time has two names
+## India time
 
-You may see `Asia/Calcutta` in one place and `Asia/Kolkata` in another. Both mean India time. They are two spellings of the same zone. For example, the **People** screen can list a person with `Asia/Calcutta` while a booking page says `Asia/Kolkata`.
+India time is written `Asia/Kolkata` on every screen and in every email. Its older name, `Asia/Calcutta`, is not shown. If you type `Calcutta` or `India` in a time zone box, the list still finds **Asia/Kolkata**.
 
 ## Teams with hosts in different zones
 

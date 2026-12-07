@@ -74,11 +74,23 @@ The words under it name your first and last month: "Demo Host Two takes bookings
 
 **The screen says "Too many tries. Please wait a few minutes and try again."**
 
-The line stands under the **Confirm** button. One visitor can make 20 bookings, 20 moves and 20 cancels an hour. After that the page waits. If the whole page shows **Too many tries** with a **Try again** button instead, the customer was opening the page too often. The steps are the same.
+The line stands under the **Confirm** button. One visitor can make 20 bookings, 20 moves and 20 cancels an hour. After that the page waits. The same line shows when one email address has already booked the same host or team 5 times that day. Those limits stop people and programs that fill your calendar with fake bookings. If the whole page shows **Too many tries** with a **Try again** button instead, the customer was opening the page too often. The steps are the same.
 
 1. Ask the customer to wait a few minutes.
 2. Ask the customer to tap **Confirm** again (or **Try again**, if the page shows that button).
 3. If you were testing the page yourself, stop. Wait an hour before you test again.
+
+**The form says "Please complete the check, then confirm again."**
+
+Your workspace has the bot check turned on: a small box right before **Confirm** that shows the customer is a person. The customer did not finish it, or it failed. Benchpress turns this check on or off for you.
+
+1. Ask the customer to tick the check again and wait until it says they passed.
+2. Ask the customer to tap **Confirm** again.
+3. If the check never loads, the customer sees **The check could not load. Reload the page and try again.** Ask them to reload the page. If it keeps failing, write to your Benchpress contact.
+
+**A customer booked a group session twice with the same email.**
+
+The screen said **You are booked** both times, but only one seat was made. The first booking and its links stay. Nothing is wrong.
 
 **A red message stands under a box on the form.**
 

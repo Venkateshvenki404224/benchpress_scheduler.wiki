@@ -3,17 +3,20 @@ Use this page when you have tried the pages in Part 9 and something still does n
 **Who:** The person who runs the workspace. Hosts and team managers ask this person first.
 
 > **In plain words.**
-> - *Your Benchpress contact* is the person at Benchpress who set up your workspace with you. Their name and how to reach them were given to you when your workspace was set up, with your first sign-in details. Workspace admins: keep them where your hosts can find them.
+> - *Your Benchpress contact* is Benchpress support. Write to them at **venkateshvenki404224@gmail.com**. Workspace admins: keep this address where your hosts can find it.
 > - A *booking link* is the web address your customer opens to book. It starts with your workspace's own web address.
 
 ## Who to ask
 
 1. Hosts and team managers: ask the person who manages your Benchpress Scheduler workspace.
-2. The workspace admin: write to your Benchpress contact, using the details you were given when your workspace was set up. If you cannot find them, look for the first message you got from Benchpress. It holds your sign-in details and their contact details.
+2. The workspace admin: write to your Benchpress contact at **venkateshvenki404224@gmail.com**. The same address is in the welcome message you got from Benchpress when your workspace was set up.
 
 Benchpress also does these things for you, so ask your Benchpress contact for them:
 
-- the first connection of Google and Zoho,
+- the first connection of Google and Zoho, and connecting Zoho once more after an update,
+- the email account that sends your booking emails, the background jobs that send reminders, and the web address used in your emails (the **Health** panel shows if one of them stops; see [Check that everything works](Check-that-everything-works)),
+- turning the bot check on your booking pages on or off,
+- loading or resetting the practice (demo) data,
 - creating a team or switching a team off,
 - making a person an admin, changing a role, or removing a person,
 - developer notes for webhooks.
@@ -31,11 +34,11 @@ Do not send your password. Benchpress never needs it.
 
 ## Before you write
 
-1. Look at [Common questions](Common-questions).
+1. Look at [Common questions](Common-questions). Workspace admins: also look at the **Health** panel on **Integrations**, and copy any warning into your message.
 2. Look at the page for your problem: [A time is missing from my booking page](A-time-is-missing-from-my-booking-page), [A customer cannot book](A-customer-cannot-book), [An email did not arrive](An-email-did-not-arrive) or [I cannot sign in or open a screen](I-cannot-sign-in-or-open-a-screen).
 3. Check that the thing you want is not on [What this version does not do](What-this-version-does-not-do).
 
-If it still does not work, write to your Benchpress contact.
+If it still does not work, write to your Benchpress contact at **venkateshvenki404224@gmail.com**.
 
 ## What to do next
 

@@ -86,6 +86,10 @@ You see the **Webhooks** card with your new webhook marked **On**, and the statu
 
 The other system did not answer, or answered with an error. Check the address with your developer, then click **Send test** again.
 
+**The box says "Use an https address. http is accepted only for a local receiver on a test site."**
+
+The address starts with `http://`, or points at a computer inside your own network. Ask your developer for an address that starts with `https://` and can be reached from the internet. Type it and click **Add webhook** again.
+
 **The signing secret box has closed and you did not copy the code.**
 
 Click **Rotate secret** on the webhook. A new box opens with a new code. Copy it and click **I have saved it**. Give the new code to your developer.

@@ -2,7 +2,7 @@ Use this page when you cannot sign in, when you forgot your password, or when a 
 
 **Who:** Hosts, team managers and the person who runs the workspace.
 
-**If you run the workspace:** the screens **People**, **Branding**, **Workspace** and **Integration log** open only for you. Other people see **Not allowed** there. See [Who can do what](Who-can-do-what).
+**If you run the workspace:** the screens **People**, **Branding**, **Workspace**, and the **Health** panel and **Activity log** on **Integrations**, open only for you. Other people see **Not allowed** there. See [Who can do what](Who-can-do-what).
 
 > **In plain words.**
 > - Your *role* is what you may do. A **Host** takes bookings. An **Admin** also sets the workspace up.
@@ -43,6 +43,10 @@ The picture shows an invented address. It does not send anything. For the screen
 
 If no email comes, check the spelling of the address and look in your junk mail. Then ask the person who manages your Benchpress Scheduler workspace. They can check that your address is in the workspace. See [An email did not arrive](An-email-did-not-arrive).
 
+**The password is right, but you still cannot sign in.**
+
+Your account may be switched off for signing in. The workspace admin then sees a red **Sign-in off** label next to your name on **People**. While it is off, you take no bookings and your booking pages show "Page not found". Ask the workspace admin. They write to the Benchpress contact to turn your sign-in on again. See [Switch a person off or on](Switch-a-person-off-or-on).
+
 **I opened a page and the Sign In screen opened instead.**
 
 You were signed out. This is normal. Sign in again. The screen you wanted opens after you sign in. See [Sign in and sign out](Sign-in-and-sign-out).
@@ -73,10 +77,6 @@ The words under it are: "This page does not exist, or it moved." (marker 1 in Fi
 | 2 | **Go to Dashboard**: click it to go back to your dashboard |
 
 A customer who sees **Page not found** on a booking link has a different problem. See [A customer cannot book](A-customer-cannot-book).
-
-**The email and password are right, and I still cannot get in.**
-
-Ask the person who manages your Benchpress Scheduler workspace to look at your name in **People**.
 
 If it still does not work, ask the person who manages your Benchpress Scheduler workspace.
 

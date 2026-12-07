@@ -72,7 +72,7 @@ After step 10, you see:
 
 - the message **Saved**,
 - the number **1** on the tab **Questions**,
-- the words **1 questions before booking** on the **How invitees see it** card at the side of the screen.
+- the words **1 question before booking** on the **How invitees see it** card at the side of the screen.
 
 In the booking form, you see **Company name** under **Email**. If your customer leaves it empty and clicks **Confirm**, the message **This answer is needed.** shows under the box and no booking is made.
 

@@ -46,7 +46,7 @@ Your customer does not sign in. The page opens on a phone or a laptop.
 ### If the zone is wrong
 
 5. The customer taps **Change** (marker 4 in Figure 1). A search box opens (marker 1 in Figure 2). **Cancel** next to the box closes the picker and keeps the old zone.
-6. The customer types a city or country, for example `Kolkata`, and taps the zone in the list (marker 2). The list shows one line for India time, **GMT+5:30 · India · Asia/Calcutta**. Asia/Calcutta is an older name for the same zone. The times change at once. Nothing is saved or sent.
+6. The customer types a city or country, for example `Kolkata`, and taps the zone in the list (marker 2). The list shows one line for India time, **Asia/Kolkata** with **GMT+5:30**. The times change at once. Nothing is saved or sent.
 
 ![Time zone picker open on a phone. 1 the search box with Kolkata typed, 2 the India time choice.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/create-your-first-event-type-08-change-zone.png)
 
@@ -55,7 +55,7 @@ Your customer does not sign in. The page opens on a phone or a laptop.
 | Marker | What it is |
 |---|---|
 | 1 | The search box. Type the city |
-| 2 | The choice to tap: the line **GMT+5:30 · India · Asia/Calcutta**, India time |
+| 2 | The choice to tap: the line **Asia/Kolkata**, **GMT+5:30**, India time |
 
 ### Book the time
 

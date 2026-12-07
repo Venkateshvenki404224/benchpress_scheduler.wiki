@@ -2,7 +2,7 @@ Use this page when someone should stop taking bookings, or start again. At the e
 
 **Who:** The person who runs the workspace, that is, the workspace admin.
 
-> **Quick version.** Open **Bookings** and look at the person's upcoming bookings first (step 1). Open **People** (step 2). Find the person's switch (step 3). Click it to switch the person off (step 4). Look for the **Off** label (step 5). To switch the person on again, click the switch a second time (step 6).
+> **Quick version.** Open **Bookings** and look at the person's upcoming bookings first (step 1). Open **People** (step 2). Find the person's switch (step 3). Click it to switch the person off. If the person has bookings to come, click **Switch off** in the box that opens (step 4). Look for the **Off** label (step 5). To switch the person on again, click the switch a second time (step 6).
 
 > **In plain words.**
 > - A *switch* is a small control at the end of a row. It is green when it is on and grey when it is off.
@@ -12,7 +12,7 @@ Use this page when someone should stop taking bookings, or start again. At the e
 ## Before you begin
 
 - Sign in as the workspace admin. See [Sign in and sign out](Sign-in-and-sign-out).
-- Check the person's upcoming bookings first. Step 1 shows how. Switching a person off does **not** cancel or move any booking that already exists. Those meetings stay in **Bookings** as they are. Only new times stop: the person's booking links show no times, and a team link no longer gives that person a booking. So decide what should happen to each meeting you find: keep it, [move it](Move-a-booking-to-another-time-host) or [cancel it](Cancel-a-booking-host). Do that before you switch the person off.
+- Check the person's upcoming bookings first. Step 1 shows how. Switching a person off does **not** cancel or move any booking that already exists. Those meetings stay in **Bookings** as they are, and your customers can still move or cancel them with the links in their emails. Only new bookings stop: the person's booking pages show "Page not found", and a team link no longer gives that person a booking. So decide what should happen to each meeting you find: keep it, [move it](Move-a-booking-to-another-time-host) or [cancel it](Cancel-a-booking-host). Do that before you switch the person off.
 
 ## Steps
 
@@ -28,14 +28,27 @@ Use this page when someone should stop taking bookings, or start again. At the e
 |---|---|
 | 1 | The switch for Asha Demowala. On means green with a tick |
 
-> **Warning.** When you switch a person off, the screen says: "Their booking links stop working." Do step 1 first, before you click the switch. Existing bookings stay as they are.
+> **Warning.** When you switch a person off, their booking pages show "Page not found" at once. Do step 1 first, before you click the switch. Existing bookings stay as they are.
 
-4. Click the switch (marker 1). A message says **Asha Demowala is off. Their booking links stop working.**
-5. Look at the row (marker 1 in Figure 2). An orange **Off** label stands next to the name, and the switch is grey.
+4. Click the switch (marker 1). A message says **Asha Demowala is off. Their booking pages show "Page not found".**
+
+   If the person has bookings to come, a box opens first (Figure 2). It asks, for example, **Switch Demo Host Two off?** and says how many upcoming bookings stay. Click **Switch off** to go on, or **Keep on** to leave the person on. The message then also says that the upcoming bookings stay.
+
+![People screen with the box Switch Demo Host Two off. 1 the sentence that 5 upcoming bookings stay, 2 Keep on, 3 Switch off.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/switch-a-person-off-or-on-03-switch-off-box.png)
+
+*Figure 2. The box that opens for a person with bookings to come. The picture shows Demo Host Two. Nobody was switched off.*
+
+| Marker | What it is |
+|---|---|
+| 1 | "Their 5 upcoming bookings stay: invitees can still reschedule or cancel them." |
+| 2 | **Keep on**: closes the box. The person stays on |
+| 3 | **Switch off**: switches the person off |
+
+5. Look at the row (marker 1 in Figure 3). An orange **Off** label stands next to the name, and the switch is grey.
 
 ![People screen after the switch is turned off. 1 the Off label next to Asha Demowala.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/switch-a-person-off-or-on-02-off.png)
 
-*Figure 2. The Off label next to the name.*
+*Figure 3. The Off label next to the name.*
 
 | Marker | What it is |
 |---|---|
@@ -45,13 +58,13 @@ Use this page when someone should stop taking bookings, or start again. At the e
 
 ## What you should see
 
-You see (Figure 2):
+You see (Figure 3):
 
 - an orange **Off** label next to the name of a person who is switched off,
 - a grey switch at the end of that row,
 - no label and a green switch for every person who is on.
 
-Bookings that already exist are not touched. Switching a person off does not delete, cancel or move them, and nobody is told. If a meeting should not go ahead, [move it](Move-a-booking-to-another-time-host) or [cancel it](Cancel-a-booking-host) yourself, as in step 1.
+Bookings that already exist are not touched. Switching a person off does not delete, cancel or move them, and nobody is told. Your customers can still move or cancel those bookings with the links in their emails. If a meeting should not go ahead, [move it](Move-a-booking-to-another-time-host) or [cancel it](Cancel-a-booking-host) yourself, as in step 1.
 
 **Check yourself.** Is the **Off** label next to the right name? Is the switch grey? Then the person is switched off. To check a person who is switched on, look for a green switch and no label.
 
@@ -64,6 +77,10 @@ The change did not go through, and the message gives a reason after the words "N
 **You do not see People in the menu.**
 
 Only the person who runs the workspace sees **People**.
+
+**A person has a red "Sign-in off" label.**
+
+The person's account cannot sign in any more. Such a person takes no bookings, and their booking pages show "Page not found", even when the switch is on. Write to your Benchpress contact if the person should sign in again.
 
 **You switched off the wrong person.**
 

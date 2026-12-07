@@ -2,13 +2,13 @@ Use this page when you want to know which teams you belong to and who else is in
 
 **Who:** Hosts and team managers, that is, anyone who belongs to a team.
 
-**Team managers:** you also see an **Edit** button on the team page. See [Change who is in your team](Change-who-is-in-your-team).
+**Team managers:** you also see an **Edit** button on the team page. With it you change the team's name and description. Only the workspace admin adds or removes members. See [Change who is in your team](Change-who-is-in-your-team).
 
 > **Quick version.** Open **Teams** (step 1). Read your team's card (step 2). Click the card (step 3). Read the **Members** panel and its tags (steps 4 and 5). Look at **Edit** (step 6). You change nothing.
 
 > **In plain words.**
 > - A *team* is a group of hosts who share bookings under one link.
-> - A *team manager* is a host who may change the team.
+> - A *team manager* is a host who looks after a team: its name, its description and its team event types.
 > - The **orange circles with numbers** on the pictures are *markers*. Each number matches a number in the text.
 > - The orange **Demo data** label and the names in the pictures (such as Demo Host One) are practice data on most pictures. They are invented. In your own workspace, you see your own names.
 
@@ -46,7 +46,7 @@ Use this page when you want to know which teams you belong to and who else is in
 |---|---|
 | 1 | **Members**: everyone who belongs to the team |
 | 2 | The tag at the end of a row (the first row is shown): **Manager** for the manager, **Member** for the others |
-| 3 | **Edit**: change who is in the team. Only a manager or the workspace admin sees it. Leave it for now |
+| 3 | **Edit**: change the team. Only a manager or the workspace admin sees it. Only the admin can change the members. Leave it for now |
 
 If a host in your team is on leave, see "When a host is on leave" in [Choose who gets the next booking](Choose-who-gets-the-next-booking).
 

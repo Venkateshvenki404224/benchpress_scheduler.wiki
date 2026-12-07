@@ -48,7 +48,7 @@ Use this page when you want clients to book time with you. At the end, you have 
 
 *About the templates (marker 5).* A template fills in some choices for you. This page uses **Blank** so that you see every choice once. When you know them, a template is a quicker start. See [Start from a ready-made template](Start-from-a-ready-made-template). Two templates, **Team interview (collective)** and **Support call (round robin)**, are for teams. Managers: they are described in [Share one link for the whole team](Share-one-link-for-the-whole-team-round-robin).
 
-4. Look at **Who is this for?** (marker 1 in Figure 2). It is set to **Me**. Leave it. This is a meeting type for you alone. If you pick a team here, the **Round robin** and **Collective** choices under **Kind** switch on (see [The four kinds of event type](The-four-kinds-of-event-type)). With **Me** they stay grey.
+4. Look at **Who is this for?** (marker 1 in Figure 2). It is set to **Me**. Leave it. This is a meeting type for you alone. A team manager can also pick a team here. Then the **Round robin** and **Collective** choices under **Kind** switch on (see [The four kinds of event type](The-four-kinds-of-event-type)). With **Me** they stay grey. A host who manages no team sees only **Me**, as in Figure 2.
 5. Click the **Title** box (marker 2) and type `Tax review (30 min)`. This is the name you and your customers see.
 
    As you type, the **Link name** box fills itself. For this title it fills in `tax-review-30-min`.
@@ -79,7 +79,7 @@ Use this page when you want clients to book time with you. At the end, you have 
 11. Leave the other choices as they are. Check each one.
     - **Needs my confirmation** (marker 3) stays off. When it is on, each booking waits until you accept it, and your customer sees **Request booking** and then **Request sent** instead of **Confirm**. See [Ask to approve each booking yourself](Ask-to-approve-each-booking-yourself). The switch under it, **Hide from my booking page**, also stays off. It is for links that only the people you send them to should use.
     - **Active** (marker 4) stays on. When it is off, your link shows "Page not found".
-    - The place of the meeting is **Jitsi video**, shown on the **How invitees see it** card. This is an online video call with a ready video room, so you do not need an account or any set-up. To use another place, see [Choose where you meet](Choose-where-you-meet). Google Meet and Zoho Meeting are connected together with Benchpress during onboarding.
+    - The place of the meeting is **Jitsi video**, shown on the **How invitees see it** card. This is an online video call with a ready video room, so you do not need an account or any set-up. To use another place, see [Choose where you meet](Choose-where-you-meet). Benchpress sets up Google Meet and Zoho Meeting with your workspace admin during onboarding.
     - The **Reminders** section at the bottom is optional. See [Send reminder emails](Send-reminder-emails).
 12. Click **Create** (marker 5). Click it once. A message says **Tax review (30 min) created**. The **Unsaved changes** label disappears, the button changes to **Save**, and the **Share** tab turns on. You stay on the same screen. Use the **Share** tab later when you want **Preview**, to see your page the way a customer does. The next steps use the list, which is the faster way to copy the link.
 

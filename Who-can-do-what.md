@@ -30,14 +30,14 @@ The menu at the side of the screen shows only the screens you may open. A host a
 | **Bookings** | Your own bookings | Your own bookings and the bookings of your team. A **Host** box lets you choose one host | Everyone's bookings. A **Host** box lets you choose one host |
 | **Reports** | Your own numbers | Your own numbers. **Team** and **Host** boxes let you look at your team | Everyone's numbers. **Team** and **Host** boxes |
 | **Availability** | Your own hours | Your own hours | Your own hours |
-| **Teams** | The teams you are in. Read only | The teams you are in. **Edit** on a team you manage | Every team. **Edit** on every team |
+| **Teams** | The teams you are in. Read only | The teams you are in. **Edit** on a team you manage: name and description only | Every team. **Edit** on every team, members included |
 | **People** | Not allowed | Not allowed | Yes. Invite a host, switch a person off or on |
-| **Integrations** | Your own accounts and your mailbox | Your own accounts and your mailbox | Your own accounts, and the workspace keys and the **Activity log** |
+| **Integrations** | Your own accounts and your mailbox | Your own accounts and your mailbox | Your own accounts, the workspace accounts, the **Health** panel and the **Activity log** |
 | **Settings** | Your own profile, zone and clock | Your own profile, zone and clock | Your own profile, zone and clock |
 | **Branding** | Not allowed | Not allowed | Yes |
 | **Workspace** | Not allowed | Not allowed | Yes |
 
-The screens **People**, **Branding**, **Workspace** and the **Activity log** on **Integrations** are only for the workspace admin.
+The screens **People**, **Branding**, **Workspace**, and the **Health** panel and **Activity log** on **Integrations**, are only for the workspace admin.
 
 ## Tasks
 
@@ -45,7 +45,8 @@ The screens **People**, **Branding**, **Workspace** and the **Activity log** on 
 |---|---|---|---|
 | Make an event type of your own | Yes | Yes | Yes |
 | Make an event type for a team | No | Yes, for a team you manage | Yes |
-| Change who is in a team and who manages it | No | Yes, for a team you manage | Yes |
+| Change a team's name and description | No | Yes, for a team you manage | Yes |
+| Change who is in a team and who manages it | No | No | Yes |
 | Choose who gets the next booking (priority and weight) | No | Yes, for a team you manage | Yes |
 | Add your logo and colours | No | No | Yes |
 | Invite a person, or switch a person off | No | No | Yes |
@@ -53,6 +54,8 @@ The screens **People**, **Branding**, **Workspace** and the **Activity log** on 
 | Look at the log of integration steps | No | No | Yes |
 
 A new team cannot be made by a manager or by the admin on their own. Benchpress sets up your teams with you during onboarding. Ask your Benchpress contact.
+
+Some settings are done by Benchpress, not by anyone in your workspace: the workspace Google and Zoho accounts, the email account, the bot check on the booking page, and the practice (demo) data. Write to your Benchpress contact for these.
 
 ## What you see when a screen is not yours
 
@@ -69,9 +72,9 @@ If you type the address of a screen that is only for the workspace admin, the sc
 
 Next to **Go to Dashboard** there is a **Log out** link. You do not need it here.
 
-## What a team member sees after Save on a team event type
+## What a team member sees on a new event type
 
-A host who is only a member of a team can start a team event type. The **Team** choice is offered under **Who is this for?**, and the hosts can be added. When this host clicks **Create** to save it, a message says **Not allowed for your role.** The event type is not saved, and the screen stays on **New event type** with **Unsaved changes**. Ask the manager of the team to make it. See [Share one link for the whole team (round robin)](Share-one-link-for-the-whole-team-round-robin).
+A host who is only a member of a team sees only **Me** under **Who is this for?**. The choices **Round robin** and **Collective** under **Kind** stay grey and say **Needs a team**. Held under the mouse, they say **Only a team manager or an admin can make team event types.** Ask the manager of the team to make it. See [Share one link for the whole team (round robin)](Share-one-link-for-the-whole-team-round-robin).
 
 ## What to do next
 

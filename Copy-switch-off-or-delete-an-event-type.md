@@ -2,7 +2,7 @@ Use this page when you want a second meeting type that looks like an old one, wh
 
 **Who:** Hosts, that is, anyone who takes bookings (consultants, salespeople, support staff).
 
-> **Quick version.** Open **Event types** (step 1). Click the three-dot button of a card, then **Duplicate** (steps 2 and 3). To stop bookings, click the card's switch (step 5). To delete, click the three-dot button, then **Delete**, and confirm (steps 6 to 8).
+> **Quick version.** Open **Event types** (step 1). Click the three-dot button of a card, then **Duplicate** (steps 2 and 3). To stop bookings, click the card's switch (step 5). If the meeting type has bookings to come, click **Turn off** in the box (steps 9 and 10). To delete, click the three-dot button, then **Delete**, and confirm (steps 6 to 8).
 
 > **In plain words.**
 > - To *copy* a meeting type is to make a second one with the same choices, under a new name and a new link.
@@ -52,7 +52,7 @@ Use this page when you want a second meeting type that looks like an old one, wh
 | 1 | The switch: grey when the meeting type is off (step 5) |
 | 2 | **Off**: the badge that shows the meeting type is off (step 4) |
 
-> **Warning.** **Delete** cannot be undone. People who have the link see "Page not found". Past bookings stay. A meeting type that has upcoming bookings cannot be deleted. A meeting type that has past bookings cannot be deleted either. Switch such a meeting type off instead.
+> **Warning.** **Delete** cannot be undone. People who have the link see "Page not found". Only a meeting type that was never booked can be deleted. A meeting type with upcoming or past bookings cannot be deleted. Switch such a meeting type off instead.
 
 6. On the card **Sales demo (30 min) (copy)**, click the three-dot button again. The menu opens.
 7. Click **Delete** (marker 4 in Figure 1). A box opens with the question **Delete 'Sales demo (30 min) (copy)'?**.
@@ -67,6 +67,25 @@ Use this page when you want a second meeting type that looks like an old one, wh
 | 1 | The text: people with this link see "Page not found", and past bookings stay |
 | 2 | **Delete**: click once to remove the meeting type (step 8) |
 
+### Switch off a meeting type that has bookings to come
+
+When a meeting type still has bookings that have not happened yet, the app asks before it switches the meeting type off. The pictures show **Tax review (30 min)**, which has one booking to come.
+
+9. Click the switch on the card. A box opens with the question **Turn 'Tax review (30 min)' off?** (Figure 4). It says that nobody can book it any more and that its link shows "Page not found".
+10. Read the sentence about the upcoming bookings (marker 1). Those bookings stay, and your customers can still move or cancel them. Click **Turn off** (marker 3) to switch it off. To leave it on, click **Keep it on** (marker 2).
+
+    After **Turn off**, a message says that the meeting type is off and that its upcoming bookings stay.
+
+![Event types screen with the box Turn Tax review (30 min) off. 1 the sentence that 1 upcoming booking stays, 2 Keep it on, 3 Turn off.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/copy-switch-off-or-delete-an-event-type-04-turn-off-box.png)
+
+*Figure 4. The box for a meeting type with a booking to come. In the picture nothing was switched off.*
+
+| Marker | What it is |
+|---|---|
+| 1 | "Its 1 upcoming booking stays: the invitee can still reschedule or cancel it." |
+| 2 | **Keep it on**: closes the box. Nothing changes |
+| 3 | **Turn off**: switches the meeting type off (step 10) |
+
 ## What you should see
 
 After step 8, the card **Sales demo (30 min) (copy)** is gone. The card **Sales demo (30 min)** is still there, with its switch on.
@@ -75,16 +94,16 @@ After step 8, the card **Sales demo (30 min) (copy)** is gone. The card **Sales 
 
 ## What your customer sees
 
-When a meeting type is off or deleted, anyone who opens its link sees "Page not found". Switch it on again to make the link work.
+When a meeting type is off or deleted, anyone who opens its link sees "Page not found". Switch it on again to make the link work. A customer who already has a booking can still move or cancel it with the links in their email.
 
 ## If something goes wrong
 
-**The screen says "This event type has 3 upcoming booking(s). Cancel them first, or turn the event type off."**
+**The screen says "This event type has 3 upcoming bookings. Cancel them first, or turn the event type off."**
 
-The meeting type has bookings that have not happened yet. The number in the message may be different.
+The meeting type has bookings that have not happened yet. The number in the message may be different. With one booking it says "This event type has 1 upcoming booking. Cancel it first, or turn the event type off."
 
 1. Click **Cancel** in the box.
-2. Cancel the upcoming bookings (see [Cancel a booking](Cancel-a-booking-host)), or switch the meeting type off (step 5).
+2. Cancel the upcoming bookings (see [Cancel a booking](Cancel-a-booking-host)), or switch the meeting type off (steps 9 and 10). The bookings stay when you switch it off.
 
 **The screen says "This event type has past bookings and cannot be deleted. Turn it off instead."**
 

@@ -14,7 +14,7 @@ Use this page when you want a button on your website that opens the booking page
 
 - Sign in. See [Sign in and sign out](Sign-in-and-sign-out).
 - Have the meeting type ready. This page uses "Tax review (30 min)" from [Create your first event type](Create-your-first-event-type).
-- Have your website on the allowed list of your workspace. If it is not, the booking page does not open in the pop-up. See [Put the booking page on your website](Put-the-booking-page-on-your-website), steps 7 to 9.
+- Have your website in **Allowed websites** in the Workspace settings first. If it is not, the booking page does not open in the pop-up. When the list is empty, no other website can show your booking page. See [Put the booking page on your website](Put-the-booking-page-on-your-website), steps 9 to 14.
 - Know who looks after your website. They paste the code.
 
 ## Steps
@@ -77,7 +77,7 @@ Your customer stays on your website. They click your button, choose a day and a 
 
 **The button opens a pop-up that stays empty.**
 
-Your website is probably not on the allowed list. Ask your admin to add it. See [Put the booking page on your website](Put-the-booking-page-on-your-website), steps 7 to 9.
+Your website is probably not in **Allowed websites**. Ask your admin to add it. See [Put the booking page on your website](Put-the-booking-page-on-your-website), steps 9 to 14.
 
 **Nothing happens when you click the button.**
 

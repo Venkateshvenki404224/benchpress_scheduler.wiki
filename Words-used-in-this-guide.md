@@ -46,7 +46,7 @@ This page has no steps. The words are in alphabetical order.
 : The customer who books a meeting. The word "invitee" is used on the screens, for example in the **How invitees see it** card and in the switch **Invitee did not show up**.
 
 *Manager*
-: A host who manages a team. A manager can change the team's members and make event types for the team. See [Who can do what](Who-can-do-what).
+: A host who manages a team. A manager can change the team's name and description and make event types for the team. Only the workspace admin changes who is in a team. See [Who can do what](Who-can-do-what).
 
 *Minimum notice*
 : How soon before a meeting a customer may still book it. With 4 hours of notice, nobody can book a time that starts in 3 hours. The box is **Minimum notice**.

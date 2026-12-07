@@ -4,7 +4,7 @@ Use this page when someone new joins your business and needs to take bookings. A
 
 **New hosts:** you do not need this page. Your workspace admin invites you. When the mail arrives, follow the link in it and set a password. Then read [Sign in and sign out](Sign-in-and-sign-out).
 
-> **Quick version.** Open **People** (step 1). Click **Invite a host** (step 2). Type the email address and the full name (steps 3 and 4). Check the time zone (step 5). Click **Send invite** (step 6). Find the new person in the list (step 7). If a message says no mail was sent, read the last part of this page.
+> **Quick version.** Open **People** (step 1). Click **Invite a host** (step 3). Type the email address and the full name (steps 4 and 5). Check the time zone (step 6). Click **Send invite** (step 7). Find the new person in the list (step 8). If a message says no mail was sent, read the last part of this page.
 
 > **In plain words.**
 > - A *host* is anyone who takes bookings, such as a consultant, a salesperson or a support person.
@@ -36,7 +36,7 @@ Use this page when someone new joins your business and needs to take bookings. A
 
 4. Click the **Email** box (marker 1 in Figure 2) and type `asha.demowala@example.com`. Type the real address of your new person. This is where the mail goes.
 5. Click the **Full name** box (marker 2) and type `Asha Demowala`. This is the name that people see on the booking page.
-6. Look at **Time zone** (marker 3). The box starts with the time zone of the computer you are using. To change it, click the box and type the name of a city, such as `London`. Then choose the zone from the list. Leave it if it is right. Figure 2 shows **Asia/Calcutta**. This is the zone of India. It is the same as **Asia/Kolkata**, and the list calls it **Kolkata, India**.
+6. Look at **Time zone** (marker 3). The box starts with the time zone of the computer you are using. To change it, click the box and type the name of a city, such as `London`. Then choose the zone from the list. Leave it if it is right. Figure 2 shows **Asia/Kolkata**, the zone of India.
 
    If the zone is wrong, the hours on this person's screens are wrong. The person can change it later in **Settings**, in the **Time** panel. See [Set up your profile](Set-up-your-profile-time-zone-and-clock) (steps 6 and 8).
 7. Click **Send invite** (marker 4). Click it once. The box closes. A message appears for a few seconds at the corner of the screen.

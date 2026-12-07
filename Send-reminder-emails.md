@@ -49,7 +49,7 @@ Use this page when you want your customer, or you, to get a reminder before a me
 
 8. Click **Save** at the top right of the screen. A message says **Saved**. The **Unsaved changes** label disappears.
 
-You can add more rows, up to five. For example, one for **1 day before** and one for **1 hour before**. Click **Add reminder** again for each one. The screen checks the limit when you click **Save**. Do not use the same time and the same recipient twice.
+You can add more rows, up to five. For example, one for **1 day before** and one for **1 hour before**. Click **Add reminder** again for each one. After the fifth row, **Add reminder** turns grey and the words **Up to 5 reminders.** show next to it. Do not use the same time and the same recipient twice.
 
 ## What you should see
 
@@ -68,7 +68,7 @@ Please keep in mind:
 
 - A reminder is only set for bookings made **after** you save. Bookings that already exist keep the reminders they had.
 - If a customer books too late for a reminder, that reminder is skipped. For example, someone who books 3 hours ahead gets no **1 day before** email.
-- Benchpress Scheduler sends the email. It cannot promise that the email reaches the inbox. Mail can go to a spam folder or come late. Ask your customers to check their spam folder, and ask the person who manages your workspace how your mail is set up.
+- Benchpress Scheduler sends the email. It cannot promise that the email reaches the inbox. Mail can go to a spam folder or come late. Ask your customers to check their spam folder, and ask your workspace admin, who can check the **Health** panel with Benchpress.
 
 ## If something goes wrong
 
@@ -79,18 +79,17 @@ You have two rows with the same time and the same recipient.
 1. Change the time or **Send to** on one row, or click the cross to remove it.
 2. Click **Save** again.
 
-**The screen says "An event type can have at most 5 reminders."**
+**Add reminder is grey and the screen says "Up to 5 reminders."**
 
-You clicked **Add reminder** more than five times. The screen lets you add the rows, but it refuses to save them when there are more than five.
-
-1. Click the cross on the extra rows until five or fewer are left.
-2. Click **Save** again.
+The meeting type already has five reminders, the most it can have. To add another time, click the cross on a row you do not need, then click **Add reminder**.
 
 **Your customer says no reminder came.**
 
 1. Ask them to look in the spam folder.
 2. Check that the booking was made more than the reminder time before the meeting.
 3. Check that **Send to** includes **Invitee**.
+4. If the meeting needed your answer first: a reminder whose time had already passed when you accepted the request is not sent late.
+5. Open **Bookings**, click the booking and look at its **Integrations** list. See [Read a booking's details](Read-a-bookings-details).
 
 If it still does not work, ask the person who manages your Benchpress Scheduler workspace.
 

@@ -25,12 +25,14 @@ The column of icons at the left is the menu. From the top, the icons are: **Dash
 
 | Marker | What it is |
 |---|---|
-| 1 | The tiles **Last 7 days** and **Last 30 days**: how many bookings you had in the last 7 and 30 days. Click a tile to open your numbers in Reports. If you manage a team, Reports can show a bigger number than the tile, because it also counts the bookings of the team's meeting types |
+| 1 | The tiles **Last 7 days** and **Last 30 days**: how many **meetings held** you had in the last 7 and 30 days, counted as in Reports. Click a tile to open your numbers in Reports. If you manage a team, Reports can show a bigger number than the tile, because it also counts the bookings of the team's meeting types |
 | 2 | **Today**: your meetings for today. It says **Nothing today** when you have none |
 | 3 | **Upcoming**: your next bookings, with the day, the time, the meeting type and the customer. It lists only the next few, so you may see fewer than five. A group session counts once for each seat |
 | 4 | **View all bookings**: click it to open the full list of your bookings |
 
 The picture shows no **Pending requests** panel, because Demo Host One has no request to answer. When a customer asks for a time that you must approve, the panel **Pending requests** appears before **Today**. Each request has **Accept** and **Decline**.
+
+When something stops your emails or your calendar, a coloured box appears at the top of the **Dashboard**, for example **Connect your Google account again**. The picture shows none, because everything works. See the section "Warnings on the Dashboard" in [Check that everything works](Check-that-everything-works).
 
 The **Event types** panel next to the tiles lists your meeting types. Each one has **Copy link**.
 

@@ -21,20 +21,20 @@ Use this page when you want to know which services your workspace uses, and what
 
 ## Steps
 
-1. Open **Integrations** in the menu at the side of the screen. It is the eighth icon from the top, a plug. The **Integrations** screen opens, with the words "Calendars, meetings, email and webhooks".
-2. Look at the heading **Workspace** (marker 1 in Figure 1). The cards under it are for the whole workspace. Only the workspace admin sees them.
-3. Look at the status of the **Google** card (marker 2). It says **Not configured**. Leave it. The next page explains it.
-4. Look at the status of the **Zoho** card (marker 3). It also says **Not configured**. Leave it.
+1. Open **Integrations** in the menu at the side of the screen. It is the eighth icon from the top, a plug. The **Integrations** screen opens, with the words "Calendars, meetings, email and webhooks". The **Health** panel at the top shows if emails, reminders and calendars work. See [Check that everything works](Check-that-everything-works).
+2. Look at the heading **Workspace** (marker 1 in Figure 1), under the **Health** panel. The cards under it are for the whole workspace. Only the workspace admin sees them.
+3. Look at the status of the **Google** card (marker 2). It says **Not connected**. Under it, the card says "Benchpress connects this with you during onboarding." Leave it.
+4. Look at the status of the **Zoho** card (marker 3). It also says **Not connected**. Leave it.
 
-![Integrations screen. 1 Workspace heading, 2 Google status Not configured, 3 Zoho status Not configured.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/see-what-is-connected-01-workspace-cards.png)
+![Integrations screen. 1 Workspace heading, 2 Google status Not connected, 3 Zoho status Not connected.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/admin/see-what-is-connected-01-workspace-cards.png)
 
 *Figure 1. The Workspace cards for Google and Zoho.*
 
 | Marker | What it is |
 |---|---|
 | 1 | **Workspace**: the heading over the cards that belong to the whole workspace |
-| 2 | **Google** status: **Not configured**. Look at it and leave it |
-| 3 | **Zoho** status: **Not configured**. Look at it and leave it |
+| 2 | **Google** status: **Not connected**. Look at it and leave it |
+| 3 | **Zoho** status: **Not connected**. Look at it and leave it |
 
 5. Scroll down until you see the **Jitsi** card (Figure 2). Use the mouse wheel, or drag two fingers on a touchpad. The cards for **Webhooks** and **Your own accounts** are lower on the same screen.
 6. Look at the **Jitsi** card. Its name is marker 1. Its status **Ready** is marker 2. Its line "No setup needed." is marker 3. Leave all three.
@@ -49,15 +49,14 @@ Use this page when you want to know which services your workspace uses, and what
 | 2 | **Ready**: the service is switched on |
 | 3 | "No setup needed.": you do nothing to use it |
 
-> **Notices on the cards.** The Google card has a note in small print, and the Zoho card has a yellow box, that say no real account is connected yet. Nothing is broken. It is true: no real account has been connected to your workspace yet for these services. Benchpress makes your first connection, and checks it, together with you during onboarding. The **Save keys** button on a card is not for you to press.
-
-> **Important.** Benchpress connects Google and Zoho with your workspace together with you during onboarding. Until then those cards say **Not configured**. Jitsi meetings work in the meantime.
+> **Important.** Benchpress connects Google and Zoho with your workspace together with you during onboarding. The technical settings are done by Benchpress, so you see no boxes to fill in. Until then those cards say **Not connected**. Jitsi meetings work in the meantime.
 
 ## What you should see
 
 You see (Figures 1 and 2):
 
-- **Not configured** on the **Google** card and on the **Zoho** card,
+- **All good** on the **Health** panel,
+- **Not connected** on the **Google** card and on the **Zoho** card,
 - **Ready** on the **Jitsi** card,
 - a **Webhooks** card with its own status, for sending booking news to another system.
 
@@ -65,7 +64,8 @@ What the words mean:
 
 | Word on the card | What it means |
 |---|---|
-| **Not configured** | No keys have been added yet. Benchpress adds them with you during onboarding |
+| **Not connected** | Benchpress has not connected the service yet. It does this with you during onboarding |
+| **Not configured** | On your own cards, under **Your own accounts**: the service is not set up for the workspace yet |
 | **Ready** | The service needs no setup. You can use it now |
 | A number and **active**, such as **1 active** | How many webhooks are switched on. See [Send booking news to another system (webhooks)](Send-booking-news-to-another-system-webhooks) |
 
@@ -77,7 +77,7 @@ Other words can appear after Benchpress links an account with you. Your Benchpre
 
 **You do not see Integrations in the menu.**
 
-Every person has **Integrations** in the menu, so first check the full list of icons. A host sees only the cards for their own accounts. The cards **Workspace**, **Webhooks** and **Activity log** are for the workspace admin only. If you need those, ask the person who manages your workspace. Benchpress gives the admin role.
+Every person has **Integrations** in the menu, so first check the full list of icons. A host sees only the cards for their own accounts. The **Health** panel, the cards under **Workspace**, **Webhooks** and **Activity log** are for the workspace admin only. If you need those, ask the person who manages your workspace. Benchpress gives the admin role.
 
 **A card says something you do not know.**
 
@@ -89,6 +89,7 @@ If it still does not work, write to your Benchpress contact.
 
 - [Connect Google Calendar, Meet and Gmail (with Benchpress)](Connect-Google-Calendar-Meet-and-Gmail-with-Benchpress)
 - [Connect Zoho CRM, Calendar and Meeting (with Benchpress)](Connect-Zoho-CRM-Calendar-and-Meeting-with-Benchpress)
+- [Check that everything works](Check-that-everything-works)
 - [Check what was sent, in the Integration log](Check-what-was-sent-in-the-Integration-log)
 - [All pages of this guide](Home)
 

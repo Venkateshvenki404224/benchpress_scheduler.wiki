@@ -1,1 +1,1 @@
-Benchpress Scheduler · MIT licence · [Source](https://github.com/Venkateshvenki404224/benchpress_scheduler) · All names, people and data in screenshots are invented.
+<sub>Benchpress Scheduler · [AGPL-3.0](https://github.com/Venkateshvenki404224/benchpress_scheduler/blob/main/LICENSE) · [Source](https://github.com/Venkateshvenki404224/benchpress_scheduler) · Support: venkateshvenki404224@gmail.com · All names, people and data in the screenshots are invented.</sub>

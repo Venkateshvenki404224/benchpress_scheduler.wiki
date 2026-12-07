@@ -17,7 +17,7 @@ Use this page when you want your customers to book a time without leaving your o
 - Sign in. See [Sign in and sign out](Sign-in-and-sign-out).
 - Have the meeting type ready. This page uses "Tax review (30 min)" from [Create your first event type](Create-your-first-event-type).
 - Know who looks after your website. Pasting the code into a page is their job, or yours if you edit the website yourself.
-- Ask your admin to check that your website is on the allowed list (steps 9 to 14). If your website is not on the list, the booking page does not appear in it.
+- Ask your admin to add your website to **Allowed websites** first (steps 9 to 14). If your website is not on the list, the booking page does not appear in it. When the list is empty, no other website can show your booking page.
 
 ## Steps
 
@@ -26,9 +26,7 @@ Use this page when you want your customers to book a time without leaving your o
 3. Click the tab **Share**. The **Share** tab opens (Figure 1).
 4. Look at **Embed on your site** and the box under it (marker 1 in Figure 1). The box holds the code. The code is blurred in the picture. You do not need to read it.
 5. Click **Copy code** (marker 2). A message says **Code copied**. Click it once. The code is now ready to paste.
-6. Read the note under the button (marker 3). It says that your site must be listed under **Embed addresses** in Workspace settings. An admin can add it there.
-
-   The screen says **Embed addresses**. The Workspace screen calls the same list **Allowed embed origins**. Both names mean the same list of websites.
+6. Read the note under the button (marker 3). It says that only the websites in **Allowed websites** (in the Workspace settings) may show your booking page. Empty means no other site can. An admin can change the list.
 
 7. Give the code to your web person, or paste it into your website where the booking page should appear. To paste, press **Ctrl+V** (on a Mac, **Command+V**).
 
@@ -40,9 +38,9 @@ Use this page when you want your customers to book a time without leaving your o
 |---|---|
 | 1 | The code box under **Embed on your site**: the part of the tab for a page on your own website |
 | 2 | **Copy code**: click it to copy the code (step 5) |
-| 3 | The note: your website must be on the allowed list (steps 6 and 9 to 14) |
+| 3 | The note about **Allowed websites**: your website must be on the list (steps 6 and 9 to 14) |
 
-8. Look at Figure 2. This is a practice website with the booking page inside it. Your customer sees your own page (marker 1). The booking page (marker 2) sits in the page, with its calendar, its times and its time zone line. The customer chooses a time on your own website.
+8. Look at Figure 2. This is a practice website with the booking page inside it. It works because the practice website was added to **Allowed websites** first. Your customer sees your own page (marker 1). The booking page (marker 2) sits in the page, with its calendar, its times and its time zone line. The customer chooses a time on your own website.
 
 ![Practice customer website with the booking page inside it. 1 the customer's own page, 2 the booking page inside it.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/put-the-booking-page-on-your-website-02-inline-on-site.png)
 
@@ -60,19 +58,19 @@ Only an admin can change the list of websites. Skip these steps if you are not a
 9. Sign in as an admin.
 10. Open **Workspace** in the menu at the side of the screen. It is the eleventh and last icon, a building.
 11. Scroll to the panel **Booking pages**.
-12. Click the box **Allowed embed origins** (marker 1 in Figure 3).
+12. Click the box **Allowed websites** (marker 1 in Figure 3).
 13. Type your website address, for example `https://www.example.com`. Type one website on each line. Type the address of the site only: start with `https://`, then the name, and nothing after it. Do not type a page name or a slash at the end.
 14. Click **Save** at the top of the screen. A message says **Workspace settings saved**. The picture does not show this click, because the practice workspace keeps its list empty.
 
-![Booking pages panel of the Workspace screen. 1 the Allowed embed origins box with an example address typed in.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/put-the-booking-page-on-your-website-03-allowed-sites.png)
+![Booking pages panel of the Workspace screen. 1 the Allowed websites box with an example address typed in.](https://raw.githubusercontent.com/wiki/Venkateshvenki404224/benchpress_scheduler/images/event-types/put-the-booking-page-on-your-website-03-allowed-sites.png)
 
-*Figure 3. The Allowed embed origins box with a practice address typed in. It was not saved.*
+*Figure 3. The Allowed websites box with a practice address typed in. It was not saved.*
 
 | Marker | What it is |
 |---|---|
-| 1 | **Allowed embed origins**: type one website address on each line (step 13). It is the same list as **Embed addresses** on the **Share** tab |
+| 1 | **Allowed websites**: type one website address on each line (step 13). It is the list that the note on the **Share** tab talks about |
 
-> **Important.** If the box is empty, any website may show your booking pages. Once you add one address, only the websites on the list may show them. Add every website that should have a booking page.
+> **Important.** If the box is empty, no other website can show your booking pages. Only the websites on the list may show them. Add every website that should have a booking page. Your own booking link keeps working either way.
 
 ## What you should see
 
@@ -91,10 +89,10 @@ Your customer sees your own website with the booking page in it. They choose a d
 
 Your website is probably not on the allowed list.
 
-1. Ask your admin to add your website address in **Workspace**, under **Allowed embed origins** (steps 9 to 14).
+1. Ask your admin to add your website address in **Workspace**, under **Allowed websites** (steps 9 to 14).
 2. Reload your website.
 
-**The screen says "\"...\" is not an origin. Use one per line, like https://example.com (no path)."**
+**The screen says "\"...\" is not a website address. Use one per line, like https://example.com (no path)."**
 
 The address in the box has a page name after the site name. Remove what follows the site name, and click **Save** again.
 

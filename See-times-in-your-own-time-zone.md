@@ -55,7 +55,7 @@ Use this page when you book a meeting and want to be sure the times on the page 
 
 > **Important.** Check the zone before you tap a time. A time tapped in the wrong zone is booked for a different hour than you expect. To fix it later, see [Move a booking to another time (customer)](Move-a-booking-to-another-time-customer).
 
-> **Tip.** A zone can have two spellings. The booking page may show `Asia/Kolkata` and an email `Asia/Calcutta`. Both mean India time.
+> **Tip.** You can also type a country, for example `India`. The list then shows **Asia/Kolkata**, India time.
 
 ## What you should see
 

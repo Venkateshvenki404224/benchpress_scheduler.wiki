@@ -72,7 +72,7 @@ The address, the junk folder, and whether the workspace can send email. See [An 
 
 **15. Which emails does my customer get?**
 
-A confirmation, a moved or cancelled notice, and reminders if you added them. See [The emails people receive](The-emails-people-receive).
+A confirmation, a moved or cancelled notice, and reminders if you added them. A request that waits for your answer gets **Request received**, and **Request moved** when it moves. See [The emails people receive](The-emails-people-receive).
 
 ## Teams
 
@@ -82,7 +82,7 @@ On a team link, Benchpress gives each booking to one free host by a written rule
 
 **17. How do I add a person to my team?**
 
-A team manager adds a member. See [Change who is in your team](Change-who-is-in-your-team).
+The workspace admin adds a member. A team manager can change the team's name and description, but not who is in it. See [Change who is in your team](Change-who-is-in-your-team).
 
 ## Your workspace
 
@@ -98,11 +98,19 @@ See [Who can do what](Who-can-do-what).
 
 Benchpress connects Google and Zoho with your workspace together with you during onboarding. See [See what is connected](See-what-is-connected).
 
-**21. I cannot sign in. What now?**
+**21. How do I know that emails and reminders work?**
+
+The workspace admin opens **Integrations** and reads the **Health** panel. **All good** means emails, reminders and calendars work. When something stops, a box also shows on the **Dashboard**. See [Check that everything works](Check-that-everything-works).
+
+**22. Which settings does Benchpress do for us?**
+
+Benchpress sets up the Google and Zoho connections with you, the email account that sends your booking emails, the background jobs that send reminders, the web address in your emails, the optional bot check on your booking pages, and the practice (demo) data. Write to your Benchpress contact for any of them. See [Get help from Benchpress](Get-help-from-Benchpress).
+
+**23. I cannot sign in. What now?**
 
 See [I cannot sign in or open a screen](I-cannot-sign-in-or-open-a-screen).
 
-**22. I cannot find a feature.**
+**24. I cannot find a feature.**
 
 See [What this version does not do](What-this-version-does-not-do). If it still does not work, ask the person who manages your Benchpress Scheduler workspace. To ask Benchpress, see [Get help from Benchpress](Get-help-from-Benchpress).
 

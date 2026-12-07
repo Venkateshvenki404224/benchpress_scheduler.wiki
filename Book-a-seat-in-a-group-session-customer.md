@@ -73,6 +73,10 @@ The list shows only the times you can still book. Tap another day or another tim
 
 A box is empty. Tap the box and type in it. Then tap **Confirm** again.
 
+**I booked the same time twice by mistake.**
+
+If you book a seat again at the same time with the same email address, the screen still says **You are booked**, but no second seat is made. Your first seat and the links in your first email stay as they are.
+
 **I want to bring someone.**
 
 Each person books a seat. Send your host's link to the other person. They book their own seat with their own name and email address.
