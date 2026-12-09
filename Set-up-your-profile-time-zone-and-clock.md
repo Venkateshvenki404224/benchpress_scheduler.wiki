@@ -87,6 +87,13 @@ Your customer sees your photo, your name and your bio at the top of your booking
 
 ## If something goes wrong
 
+**Settings shows a blue box: "You do not take bookings with this account".**
+
+Your account has no host profile, so there is no profile to set. This happens to the workspace admin.
+
+- To take bookings yourself, click **Make me a host**. The page opens again with your profile, ready to fill in.
+- If you are signed in as **Administrator**, there is no **Make me a host**. That account is shared and has no real mailbox, so it cannot take bookings. Click **Open People**, invite yourself with your own email address, and sign in as that person. See [Invite a person as a host](Invite-a-person-as-a-host).
+
 **The screen says "Enter your name."**
 
 The **Display name** box is empty. Type your name and click **Save** again.

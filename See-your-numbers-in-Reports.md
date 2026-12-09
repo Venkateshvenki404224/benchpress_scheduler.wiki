@@ -27,6 +27,8 @@ Use this page when you want to know how many bookings you had, how many meetings
 
    The screen changes at once. Nothing is saved or sent.
 
+   Reports count each booking on the day of its meeting, not the day it was made. **This month** is the whole calendar month, so a meeting booked for later this month counts at once under **Bookings**. **Meetings held** only counts meetings that have already ended. **This month** is compared with the whole month before.
+
    If you choose **Custom range**, two date boxes called **From** and **To** appear. The screen says **Pick a start and an end date to see the report.** until you choose both dates.
 
 4. Look at the **Event type** box (marker 2). **All event types** is chosen. Leave it to count every meeting type. Choose one meeting type to count only that one.
@@ -112,6 +114,8 @@ You see the **Reports** screen with:
 **The screen says "No bookings in this period."**
 
 There are no bookings in the days you chose, or the filters hide them. The screen adds: Try a longer period or clear the filters.
+
+Remember that a booking counts on the day of its meeting. A meeting next month is not in **This month**, even if it was booked today. Use **Custom range** to include it.
 
 1. Click **Period** and choose **Last 90 days**.
 2. Set **Event type**, **Team** and **Host** back to **All event types**, **All teams** and **All hosts**.
