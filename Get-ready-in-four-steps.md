@@ -83,6 +83,8 @@ The step turns done only after your first booking is made. Wait for a customer t
 
 Your dashboard shows it only until the steps are done.
 
+If you signed in as the workspace admin and a blue box says **You do not take bookings with this account**, your account has no host profile. The four steps are for people who take bookings, so they do not show for you. Click **Open People** in the box and invite the people who take bookings. Each of them sees the four steps when they sign in. To take bookings yourself, invite yourself with your own email address. See [Invite a person as a host](Invite-a-person-as-a-host). Click **Dismiss** to hide the blue box.
+
 If it still does not work, ask the person who manages your Benchpress Scheduler workspace.
 
 ## What to do next

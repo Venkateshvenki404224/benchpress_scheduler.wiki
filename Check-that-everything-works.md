@@ -79,7 +79,7 @@ The same problems also show as coloured boxes at the top of the **Dashboard**, u
 
 | Box on the Dashboard | Who sees it | What you do |
 |---|---|---|
-| **Email is not set up** (red) | Everyone | Write to your Benchpress contact |
+| **Email is not set up** (red) | Everyone. The workspace admin reads **Write to your Benchpress contact**; a host reads **Ask the person who manages this site** | Write to your Benchpress contact. The waiting emails go out once email works |
 | **Connect your Google account again** (or Zoho) | The host whose calendar stopped working | Click **Open Integrations** in the box. On your own Google or Zoho card, click **Sign in again** and sign in. The host also gets an email with the same title |
 | A number of **booking emails were not delivered** | A host sees their own bookings. The admin sees all | A host asks the workspace admin. The admin clicks **Open Activity log** and writes to the Benchpress contact |
 | A number of **hosts must connect their calendar again**, with their names | The workspace admin | Ask each named host to sign in again, as in the second row |

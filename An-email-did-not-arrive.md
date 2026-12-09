@@ -43,7 +43,7 @@ Emails are sent soon after the booking. A customer's mail service can take longe
 
 **4. The workspace is not set up to send email.** *The workspace admin checks this.*
 
-Open the **Dashboard**. If email cannot be sent, a red box at the top of the screen says **Email is not set up**. If emails were refused, a box says how many **booking emails were not delivered** in the last 7 days. Under it the screen says that confirmations and reminders cannot be sent until an admin adds an outgoing email account. A person who is not an admin also reads **Ask the person who manages this site.**
+Open the **Dashboard**. If email cannot be sent, a red box at the top of the screen says **Email is not set up**. If emails were refused, a box says how many **booking emails were not delivered** in the last 7 days. Under it the screen says that confirmations and reminders cannot be sent until an outgoing email account is added. The workspace admin also reads **Write to your Benchpress contact**. A person who is not an admin reads **Ask the person who manages this site.**
 
 1. Look at the top of the **Dashboard** for the red box.
 2. If it is there, write down the words in it.
